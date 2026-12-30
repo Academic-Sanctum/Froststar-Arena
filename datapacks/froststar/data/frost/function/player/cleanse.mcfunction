@@ -13,3 +13,4 @@ execute if entity @s[tag=fs.veiled] run function frost:veil/end
 execute if entity @s[tag=fs.aiming] run function frost:charge/cancel
 function frost:player/dispel
 execute if entity @s[tag=fs.q_active] run function frost:control/unmark
+function yan:bleed/clear

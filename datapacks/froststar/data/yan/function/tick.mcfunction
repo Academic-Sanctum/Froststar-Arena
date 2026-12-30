@@ -7,5 +7,7 @@ execute as @e[type=block_display,tag=yn.glass] at @s run function yan:fx/glass
 execute as @e[type=marker,tag=yn.wound] at @s run function yan:stab/tick
 execute as @e[type=marker,tag=yn.cage] at @s run function yan:r/pin
 
+scoreboard players remove @e[scores={yn.hit=1..}] yn.hit 1
+execute as @e[type=marker,tag=yn.bleed] at @s run function yan:bleed/tick
 execute as @e[tag=yn.lit] run function yan:q/dim
 execute as @a[tag=yn.masked] run function yan:name/check

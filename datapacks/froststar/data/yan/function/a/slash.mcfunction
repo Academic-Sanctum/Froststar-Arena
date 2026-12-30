@@ -1,3 +1,5 @@
+# 本体或前一个镜像已触发背刺时，同一轮剩余镜像不能补普通刀。
+execute if score @a[tag=fs.source,limit=1] yn.backcd matches 1.. run return 0
 tag @s add yn.blade
 execute rotated ~ 0 run function yan:fx/slash
 scoreboard players set @s yn.step 20
