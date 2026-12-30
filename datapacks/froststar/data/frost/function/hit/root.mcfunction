@@ -1,4 +1,5 @@
 scoreboard players set @s fs.dmg 12
+execute if score @s fs.iceguard matches 1.. run return 0
 execute if entity @s[tag=fs.hero3,scores={fs.plated=1..,fs.shield=1..}] run return 0
 execute if entity @s[type=mannequin,tag=fs.bot] run scoreboard players set @s fs.root 24
 execute unless entity @s[type=player] run return 0

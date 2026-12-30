@@ -1,12 +1,12 @@
 execute if items entity @s hotbar.0 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:1}}] run item modify entity @s hotbar.0 frost:art/rin_a
 execute if items entity @s hotbar.0 minecraft:gunpowder[minecraft:custom_data~{froststar:{gear:1b,key:1}}] run item modify entity @s hotbar.0 frost:art/rin_a_cd
-execute if items entity @s hotbar.1 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:2}}] run item modify entity @s hotbar.1 frost:art/rin_q
+execute if items entity @s hotbar.1 minecraft:stick[minecraft:custom_data~{froststar:{gear:1b,key:2}}] run item modify entity @s hotbar.1 frost:art/rin_q
 execute if items entity @s hotbar.1 minecraft:gunpowder[minecraft:custom_data~{froststar:{gear:1b,key:2}}] run item modify entity @s hotbar.1 frost:art/rin_q_cd
-execute if items entity @s hotbar.2 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:3}}] run item modify entity @s hotbar.2 frost:art/rin_w
+execute if items entity @s hotbar.2 minecraft:stick[minecraft:custom_data~{froststar:{gear:1b,key:3}}] run item modify entity @s hotbar.2 frost:art/rin_w
 execute if items entity @s hotbar.2 minecraft:gunpowder[minecraft:custom_data~{froststar:{gear:1b,key:3}}] run item modify entity @s hotbar.2 frost:art/rin_w_cd
 execute if items entity @s hotbar.3 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:4}}] run item modify entity @s hotbar.3 frost:art/rin_e
 execute if items entity @s hotbar.3 minecraft:gunpowder[minecraft:custom_data~{froststar:{gear:1b,key:4}}] run item modify entity @s hotbar.3 frost:art/rin_e_cd
-execute if items entity @s hotbar.4 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:5}}] run item modify entity @s hotbar.4 frost:art/rin_r
+execute if items entity @s hotbar.4 minecraft:stick[minecraft:custom_data~{froststar:{gear:1b,key:5}}] run item modify entity @s hotbar.4 frost:art/rin_r
 execute if items entity @s hotbar.4 minecraft:gunpowder[minecraft:custom_data~{froststar:{gear:1b,key:5}}] run item modify entity @s hotbar.4 frost:art/rin_r_cd
 execute if items entity @s hotbar.3 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:4,echo:1b}}] run item modify entity @s hotbar.3 frost:art/rin_echo
 execute if items entity @s armor.head *[minecraft:custom_data~{froststar:{gear:1b,key:6}}] run item modify entity @s armor.head frost:art/rin_helmet

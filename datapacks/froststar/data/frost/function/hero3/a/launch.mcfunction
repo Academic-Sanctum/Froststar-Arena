@@ -1,2 +1,2 @@
 scoreboard players add @s fs.dmg 6
-function frost:hero3/status/launch
+execute unless score @s fs.iceguard matches 1.. run function frost:hero3/status/launch

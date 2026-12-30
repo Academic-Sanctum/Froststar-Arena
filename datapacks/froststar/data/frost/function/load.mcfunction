@@ -91,6 +91,11 @@ scoreboard objectives add fs.wall dummy
 scoreboard objectives add fs.cross dummy
 scoreboard objectives add fs.raised dummy
 scoreboard objectives add fs.charge dummy
+scoreboard objectives add fs.iceguard dummy
+scoreboard objectives add fs.channel dummy
+scoreboard players set #3 fs.sys 3
+scoreboard players set #8 fs.sys 8
+scoreboard players set #16 fs.sys 16
 scoreboard objectives add fs.veil dummy
 scoreboard objectives add fs.hslot dummy
 scoreboard objectives add fs.uslot dummy
@@ -167,7 +172,7 @@ scoreboard players set #100 fs.sys 100
 execute as @a[tag=fs.play,tag=fs.hero2] run function frost:hero2/r/resume
 execute as @a[tag=fs.play,tag=fs.hero2] run function frost:hero2/cooldown/invalidate
 execute as @a[tag=fs.play,tag=!fs.hero2] run function frost:cooldown/invalidate
-execute as @a[tag=!fs.play] if entity @s[tag=fs.aiming] run function frost:charge/cancel
+execute as @a[tag=fs.aiming] run function frost:charge/cancel
 execute as @a[tag=!fs.play] if entity @s[tag=fs.veiled] run function frost:veil/end
 function frost:health/init
 tag @e[tag=fs.bow_slow] add fs.star_slow

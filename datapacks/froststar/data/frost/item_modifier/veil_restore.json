@@ -335,7 +335,7 @@
                                     "on_fail": {
                                       "type": "minecraft:filtered",
                                       "item_filter": {
-                                        "items": "minecraft:carrot_on_a_stick",
+                                        "items": "minecraft:stick",
                                         "components": {
                                           "minecraft:item_model": "minecraft:air"
                                         },
@@ -352,7 +352,7 @@
                                       "on_fail": {
                                         "type": "minecraft:filtered",
                                         "item_filter": {
-                                          "items": "minecraft:carrot_on_a_stick",
+                                          "items": "minecraft:stick",
                                           "components": {
                                             "minecraft:item_model": "minecraft:air"
                                           },
@@ -386,7 +386,7 @@
                                           "on_fail": {
                                             "type": "minecraft:filtered",
                                             "item_filter": {
-                                              "items": "minecraft:carrot_on_a_stick",
+                                              "items": "minecraft:stick",
                                               "components": {
                                                 "minecraft:item_model": "minecraft:air"
                                               },

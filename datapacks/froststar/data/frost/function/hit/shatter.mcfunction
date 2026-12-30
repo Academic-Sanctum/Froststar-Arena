@@ -1,6 +1,6 @@
 tag @s add fs.shatter
 scoreboard players set @s fs.mark 0
-scoreboard players set @s fs.dmg 20
+scoreboard players add @s fs.dmg 6
 scoreboard players add @e[tag=fs.source,limit=1] fs.mp 8
 execute as @e[tag=fs.source,limit=1] if score @s fs.mp matches 101.. run scoreboard players set @s fs.mp 100
 execute as @a[tag=fs.source,limit=1] run execute at @s run playsound minecraft:block.amethyst_cluster.break player @s ~ ~ ~ 0.6 1.35

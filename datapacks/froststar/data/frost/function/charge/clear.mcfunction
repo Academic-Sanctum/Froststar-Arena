@@ -6,5 +6,7 @@ attribute @s minecraft:movement_speed modifier remove frost:aim
 attribute @s minecraft:jump_strength modifier remove frost:aim
 attribute @s minecraft:gravity modifier remove frost:aim
 tag @s remove fs.aiming
+tag @s remove fs.held
+scoreboard players set @s fs.channel 0
 scoreboard players set @s fs.charge 0
 scoreboard players set @s fs.hud 0

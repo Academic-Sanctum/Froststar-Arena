@@ -1,4 +1,5 @@
 # 对战生命与原版 Health 独立。护盾先扣，伤害永远不会调用 /damage。
+tag @s remove fs.guarded
 scoreboard players set @s fs.out 100
 scoreboard players set @e[tag=fs.source,limit=1] fs.out 100
 scoreboard players set @e[tag=fs.source,limit=1] fs.hud 0
@@ -12,6 +13,7 @@ execute if entity @s[type=player,scores={fs.side=1..3}] if entity @a[tag=fs.sour
 execute if entity @a[tag=fs.source,tag=fs.hero3,scores={fs.pit=1..}] run function frost:hero3/r/boost
 execute if entity @s[tag=fs.hero3,scores={fs.pit=1..}] run function frost:hero3/r/guard
 execute if entity @s[tag=yn.clone] run return run function yan:clone/hurt
+execute if score @s fs.iceguard matches 1.. if score @s fs.dmg matches 1.. run function frost:iceguard/absorb
 scoreboard players operation @s fs.value = @s fs.dmg
 execute if score @s fs.shield matches 1.. run function frost:hit/absorb
 execute if entity @s[tag=fs.hero3,scores={fs.plated=1..}] run function frost:hero3/w/absorb

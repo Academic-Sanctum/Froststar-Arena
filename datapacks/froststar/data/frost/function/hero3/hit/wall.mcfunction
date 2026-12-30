@@ -1,7 +1,7 @@
 execute unless entity @s[tag=fs.enemy,scores={fs.ko=0,fs.hp=1..}] run return 0
 scoreboard players set @s fs.dmg 8
 execute if entity @a[tag=fs.source,tag=fs.hero3,scores={fs.hot=1..},limit=1] run scoreboard players set @s fs.dmg 14
-execute unless entity @s[tag=fs.hero3,scores={fs.plated=1..,fs.shield=1..}] run function frost:hero3/status/stun
+execute unless entity @s[tag=fs.hero3,scores={fs.plated=1..,fs.shield=1..}] unless score @s fs.iceguard matches 1.. run function frost:hero3/status/stun
 execute unless score #art fs.sys matches 1 run playsound minecraft:block.anvil.land player @a[distance=..28] ~ ~ ~ 0.36 0.81
 particle minecraft:block{block_state:"minecraft:polished_blackstone"} ~ ~1 ~ 0.32 0.6 0.32 0.2 24 normal @a[distance=..42]
 particle minecraft:dust{color:[1.0,0.839,0.537],scale:1.46} ~0.72 ~1 ~0 0 0 0 0 1 force @a[distance=..42]

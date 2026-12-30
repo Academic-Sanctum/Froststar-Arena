@@ -49,3 +49,5 @@ function frost:health/maintenance
 execute as @e[type=item_display,tag=fs.seal] run function frost:art/fx/tick
 execute if score #art fs.sys matches 1 as @a[tag=fs.hero3,tag=fs.play,scores={fs.plated=1..,fs.shield=1..,fs.ko=0}] at @s run function frost:art/ward/tick
 execute as @e[type=item_display,tag=fs.ward] unless score @s fs.stamp = #clock fs.sys run kill @s
+function frost:iceguard/visual
+tag @a[tag=fs.guarded] remove fs.guarded

@@ -1,5 +1,6 @@
 execute if score @s fs.w matches 1.. run return run function frost:ui/cooldown
 execute unless score @s fs.mp matches 24.. run return run function frost:ui/empty
+execute if entity @s[type=player,tag=!fs.aiming] run return run function frost:charge/start {slot:3}
 scoreboard players remove @s fs.mp 24
 scoreboard players set @s fs.w 200
 scoreboard players set @s fs.lock 4

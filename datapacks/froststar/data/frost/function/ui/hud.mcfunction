@@ -46,6 +46,10 @@ execute if entity @s[tag=fs.dark_lit,tag=fs.veiled] run data modify storage fros
 execute if entity @s[tag=fs.stunned] run data modify storage frost:tmp bar.status set value "眩晕"
 data modify storage frost:tmp bar.boost set value ""
 execute if entity @s[tag=fs.boosted] run function frost:buff/label
+data modify storage frost:tmp bar.guard set value ""
+execute if score @s fs.iceguard matches 1 run data modify storage frost:tmp bar.guard set value "  冰盾×1"
+execute if score @s fs.iceguard matches 2 run data modify storage frost:tmp bar.guard set value "  冰盾×2"
+execute if score @s fs.iceguard matches 3 run data modify storage frost:tmp bar.guard set value "  冰盾×3"
 data modify storage frost:tmp bar.combo set value ""
 execute if score @s fs.chain_t matches 1.. if score @s fs.chain matches 1 run data modify storage frost:tmp bar.combo set value "  连击 1/3"
 execute if score @s fs.chain_t matches 1.. if score @s fs.chain matches 2 run data modify storage frost:tmp bar.combo set value "  连击 2/3"

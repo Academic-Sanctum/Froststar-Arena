@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "hold": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:stick",
+          "predicates": {
+            "minecraft:custom_data": "{froststar:{gear:1b,charge:1b}}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "frost:charge/hold"
+  }
+}
