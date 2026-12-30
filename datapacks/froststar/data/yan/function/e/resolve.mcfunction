@@ -6,7 +6,6 @@ scoreboard players set @s fs.hud 0
 execute at @s run function yan:fx/vanish
 tp @s ~ ~ ~
 execute as @e[tag=yn.link,limit=1] run function yan:clone/remove
-function yan:sync
 function yan:fx/arrive
 function yan:fx/screen
 function frost:veil/start

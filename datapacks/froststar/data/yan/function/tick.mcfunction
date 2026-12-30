@@ -1,6 +1,5 @@
 execute as @a[tag=yn.hero,tag=fs.play,scores={fs.ko=0}] at @s run function yan:clock
 execute as @e[tag=yn.clone] at @s run function yan:clone/tick
-execute as @a[tag=yn.hero,tag=fs.play,scores={yn.window=1..}] run function yan:sync
 execute as @e[tag=yn.burst] at @s run function yan:burst/tick
 execute as @e[tag=yn.art] at @s run function yan:fx/tick
 execute as @e[type=block_display,tag=yn.glass] at @s run function yan:fx/glass

@@ -6,6 +6,5 @@ scoreboard players set @s fs.hud 0
 scoreboard players set @s fs.note 0
 scoreboard players set @s fs.lock 2
 execute at @s run function yan:fx/arrive
-function yan:sync
 
 execute as @e[tag=yn.pick,tag=yn.lit] run function yan:q/dim

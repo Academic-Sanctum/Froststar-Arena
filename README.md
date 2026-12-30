@@ -1,14 +1,14 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.2](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.2)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.3](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.3)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
 | 下载 | 适用场景 |
 | --- | --- |
-| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.2/Froststar-Arena-1.0.2.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
-| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.2/Froststar-Exporter-1.0.2.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
-| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.2/Froststar-Art-1.0.2.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
+| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.3/Froststar-Arena-1.0.3.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
+| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.3/Froststar-Exporter-1.0.3.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
+| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.3/Froststar-Art-1.0.3.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
 
 ## 第一次开局
 
@@ -51,7 +51,7 @@
 <details>
 <summary><strong>魇 · 镜界行者</strong>　镜像刺杀　生命 85　移速 110%</summary>
 
-进场前在墙后留一道分身，借飞刀标记绕到对手背后。背刺后，目标会流血 3 秒，移动时留下血迹。趁普攻冷却，用换位的浓烟掩护撤退。
+用 W 召唤两个镜像独自追击敌人，趁对手躲飞刀时换位绕背。镜像每秒各消耗 2 点法力，记得为 E 留出 14 点。背刺后，目标会流血 3 秒，移动时留下血迹。
 
 [查看魇的技能与连招 →](docs/heroes/yan.md)
 

@@ -8,7 +8,7 @@ scoreboard players set @s yn.phase 0
 scoreboard players set @s yn.window 0
 scoreboard players set @s yn.flash 0
 scoreboard players set @s yn.bonus 0
-scoreboard players set @s yn.carry 0
+scoreboard players set @s yn.link 0
 scoreboard players set @s yn.swing 0
 function yan:cooldown/invalidate
 scoreboard players set @s yn.combo 0
