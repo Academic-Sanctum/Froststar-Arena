@@ -1,0 +1,13 @@
+execute positioned 0.5 63.1 -39.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 18.5 65.1 -39.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned -17.5 65.1 -39.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 0.5 65.1 -21.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 0.5 65.1 -57.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 32.5 70.1 -39.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned -31.5 70.1 -39.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 0.5 70.1 -7.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 0.5 70.1 -71.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 34.5 68.1 -5.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned -33.5 68.1 -5.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned 34.5 68.1 -73.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa
+execute positioned -33.5 68.1 -73.5 if loaded ~ ~ ~ unless entity @e[type=item_display,tag=gl.drop,distance=..0.25] summon minecraft:item_display run function glacier:loot/init_ffa

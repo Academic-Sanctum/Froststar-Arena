@@ -1,0 +1,10 @@
+execute if score @s fs.side matches 1 run tag @a[tag=fs.play,tag=!fs.source,gamemode=!spectator,distance=..9,scores={fs.side=1,fs.ko=0,fs.grace=0}] add fs.enemy
+execute if score @s fs.side matches 2 run tag @a[tag=fs.play,tag=!fs.source,gamemode=!spectator,distance=..9,scores={fs.side=3,fs.ko=0,fs.grace=0}] add fs.enemy
+execute if score @s fs.side matches 3 run tag @a[tag=fs.play,tag=!fs.source,gamemode=!spectator,distance=..9,scores={fs.side=2,fs.ko=0,fs.grace=0}] add fs.enemy
+execute if score @s fs.side matches 4 unless score @s fs.ai matches 1.. as @e[type=armor_stand,tag=fs.dummy,distance=..9,scores={fs.ko=0}] if score @s fs.owner = @a[tag=fs.source,limit=1] fs.id run tag @s add fs.enemy
+execute if score @s fs.side matches 4 if score @s fs.ai matches 1.. if score @s fs.duel matches 0 as @e[type=mannequin,tag=fs.bot,distance=..9,scores={fs.ko=0}] if score @s fs.owner = @a[tag=fs.source,limit=1] fs.id run tag @s add fs.enemy
+execute if entity @s[type=mannequin,tag=fs.bot] as @a[tag=fs.play,distance=..9,gamemode=!spectator,scores={fs.side=4,fs.ai=1..,fs.duel=0,fs.grace=0,fs.ko=0}] if score @s fs.id = @e[type=mannequin,tag=fs.source,limit=1] fs.owner run tag @s add fs.enemy
+execute if score @s fs.side matches 1 as @e[type=mannequin,tag=yn.clone,tag=!yn.dead,distance=..9,scores={fs.side=1,fs.ko=0}] unless score @s fs.owner = @a[tag=fs.source,limit=1] fs.id run tag @s add fs.enemy
+execute if score @s fs.side matches 2 as @e[type=mannequin,tag=yn.clone,tag=!yn.dead,distance=..9,scores={fs.side=3,fs.ko=0}] unless score @s fs.owner = @a[tag=fs.source,limit=1] fs.id run tag @s add fs.enemy
+execute if score @s fs.side matches 3 as @e[type=mannequin,tag=yn.clone,tag=!yn.dead,distance=..9,scores={fs.side=2,fs.ko=0}] unless score @s fs.owner = @a[tag=fs.source,limit=1] fs.id run tag @s add fs.enemy
+execute if entity @s[tag=fs.bot] as @e[type=mannequin,tag=yn.clone,tag=!yn.dead,distance=..9,scores={fs.side=4,fs.ko=0}] if score @s fs.owner = @e[tag=fs.source,tag=fs.bot,limit=1] fs.owner run tag @s add fs.enemy

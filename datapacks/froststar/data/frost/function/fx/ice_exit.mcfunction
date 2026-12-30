@@ -1,0 +1,12 @@
+particle minecraft:snowflake ~ ~1.0 ~ 0.28 0.5 0.28 0.07 22 force @a[distance=..42]
+particle minecraft:dust{color:[0.451,0.886,1.0],scale:1.0} ~0.66 ~0.16 ~0 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.976,1.0],scale:1.0} ~0.534 ~0.16 ~0.388 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.451,0.886,1.0],scale:1.0} ~0.204 ~0.16 ~0.628 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.976,1.0],scale:1.0} ~-0.204 ~0.16 ~0.628 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.451,0.886,1.0],scale:1.0} ~-0.534 ~0.16 ~0.388 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.976,1.0],scale:1.0} ~-0.66 ~0.16 ~0 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.451,0.886,1.0],scale:1.0} ~-0.534 ~0.16 ~-0.388 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.976,1.0],scale:1.0} ~-0.204 ~0.16 ~-0.628 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.451,0.886,1.0],scale:1.0} ~0.204 ~0.16 ~-0.628 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.976,1.0],scale:1.0} ~0.534 ~0.16 ~-0.388 0 0 0 0 1 force @a[distance=..42]
+playsound minecraft:block.amethyst_block.chime player @a[distance=..18] ~ ~ ~ 0.55 1.62

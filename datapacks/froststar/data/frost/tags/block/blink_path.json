@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#frost:blink_air",
+    "#frost:blink_ice"
+  ]
+}

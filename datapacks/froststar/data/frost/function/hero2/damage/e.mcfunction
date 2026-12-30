@@ -1,0 +1,6 @@
+execute unless entity @s[tag=fs.enemy,scores={fs.ko=0,fs.hp=1..}] run return 0
+execute unless entity @s[tag=fs.hero3,scores={fs.plated=1..,fs.shield=1..}] run function frost:hero2/mark/spend
+scoreboard players set @s fs.dmg 2
+function frost:hero2/fx/impact
+function frost:hit/apply
+tag @s remove fs.broken_seal

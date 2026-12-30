@@ -1,0 +1,44 @@
+execute if score #art fs.sys matches 1 unless entity @s[tag=fs.veiled] if items entity @s hotbar.8 *[minecraft:custom_data~{froststar:{menu:1b}}] unless items entity @s hotbar.8 *[minecraft:item_model="frost:manual"] run item modify entity @s hotbar.8 frost:art/manual
+execute if items entity @s hotbar.8 *[minecraft:custom_data~{froststar:{menu:1b}}] run return 0
+execute if items entity @s hotbar.0 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.0"}
+execute if items entity @s hotbar.1 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.1"}
+execute if items entity @s hotbar.2 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.2"}
+execute if items entity @s hotbar.3 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.3"}
+execute if items entity @s hotbar.4 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.4"}
+execute if items entity @s hotbar.5 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.5"}
+execute if items entity @s hotbar.6 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.6"}
+execute if items entity @s hotbar.7 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"hotbar.7"}
+execute if items entity @s weapon.offhand *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"weapon.offhand"}
+execute if items entity @s inventory.0 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.0"}
+execute if items entity @s inventory.1 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.1"}
+execute if items entity @s inventory.2 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.2"}
+execute if items entity @s inventory.3 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.3"}
+execute if items entity @s inventory.4 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.4"}
+execute if items entity @s inventory.5 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.5"}
+execute if items entity @s inventory.6 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.6"}
+execute if items entity @s inventory.7 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.7"}
+execute if items entity @s inventory.8 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.8"}
+execute if items entity @s inventory.9 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.9"}
+execute if items entity @s inventory.10 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.10"}
+execute if items entity @s inventory.11 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.11"}
+execute if items entity @s inventory.12 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.12"}
+execute if items entity @s inventory.13 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.13"}
+execute if items entity @s inventory.14 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.14"}
+execute if items entity @s inventory.15 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.15"}
+execute if items entity @s inventory.16 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.16"}
+execute if items entity @s inventory.17 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.17"}
+execute if items entity @s inventory.18 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.18"}
+execute if items entity @s inventory.19 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.19"}
+execute if items entity @s inventory.20 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.20"}
+execute if items entity @s inventory.21 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.21"}
+execute if items entity @s inventory.22 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.22"}
+execute if items entity @s inventory.23 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.23"}
+execute if items entity @s inventory.24 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.24"}
+execute if items entity @s inventory.25 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.25"}
+execute if items entity @s inventory.26 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"inventory.26"}
+execute if items entity @s player.cursor *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"player.cursor"}
+execute if items entity @s player.crafting.0 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"player.crafting.0"}
+execute if items entity @s player.crafting.1 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"player.crafting.1"}
+execute if items entity @s player.crafting.2 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"player.crafting.2"}
+execute if items entity @s player.crafting.3 *[minecraft:custom_data~{froststar:{menu:1b}}] run return run function glacier:book/restore {from:"player.crafting.3"}
+execute unless items entity @s hotbar.8 * run function glacier:book

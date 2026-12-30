@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "frost:jun_a",
+    "minecraft:enchantment_glint_override": false
+  }
+}

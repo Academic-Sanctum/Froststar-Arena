@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "frost:item/armor/rin_boots",
+    "minecraft:equippable": {
+      "asset_id": "frost:rin",
+      "slot": "feet",
+      "swappable": false,
+      "equip_sound": "minecraft:item.armor.equip_iron",
+      "shearing_sound": "minecraft:item.shears.snip"
+    },
+    "!minecraft:trim": {}
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:carrot_on_a_stick",
+    "components": {
+      "minecraft:item_model": "minecraft:air"
+    },
+    "predicates": {
+      "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":55}}"
+    }
+  },
+  "on_pass": {
+    "type": "minecraft:set_components",
+    "components": {
+      "minecraft:item_model": "minecraft:nether_star"
+    }
+  },
+  "on_fail": {
+    "type": "minecraft:filtered",
+    "item_filter": {
+      "items": "minecraft:carrot_on_a_stick",
+      "components": {
+        "minecraft:item_model": "minecraft:air"
+      },
+      "predicates": {
+        "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":54}}"
+      }
+    },
+    "on_pass": {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:item_model": "minecraft:ender_pearl"
+      }
+    },
+    "on_fail": {
+      "type": "minecraft:filtered",
+      "item_filter": {
+        "items": "minecraft:carrot_on_a_stick",
+        "components": {
+          "minecraft:item_model": "minecraft:air"
+        },
+        "predicates": {
+          "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":53}}"
+        }
+      },
+      "on_pass": {
+        "type": "minecraft:set_components",
+        "components": {
+          "minecraft:item_model": "minecraft:red_stained_glass_pane"
+        }
+      },
+      "on_fail": {
+        "type": "minecraft:filtered",
+        "item_filter": {
+          "items": "minecraft:carrot_on_a_stick",
+          "components": {
+            "minecraft:item_model": "minecraft:air"
+          },
+          "predicates": {
+            "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":52}}"
+          }
+        },
+        "on_pass": {
+          "type": "minecraft:set_components",
+          "components": {
+            "minecraft:item_model": "minecraft:flint"
+          }
+        },
+        "on_fail": {
+          "type": "minecraft:filtered",
+          "item_filter": {
+            "items": "minecraft:carrot_on_a_stick",
+            "components": {
+              "minecraft:item_model": "minecraft:air"
+            },
+            "predicates": {
+              "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":51}}"
+            }
+          },
+          "on_pass": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "minecraft:iron_sword"
+            }
+          },
+          "on_fail": {
+            "type": "minecraft:filtered",
+            "item_filter": {
+              "items": "minecraft:leather_helmet",
+              "components": {
+                "minecraft:item_model": "minecraft:air"
+              },
+              "predicates": {
+                "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":6}}"
+              }
+            },
+            "on_pass": {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "minecraft:leather_helmet",
+                "minecraft:equippable": {
+                  "slot": "head",
+                  "swappable": false,
+                  "asset_id": "minecraft:leather",
+                  "equip_sound": "minecraft:item.armor.equip_leather",
+                  "shearing_sound": "minecraft:item.shears.snip"
+                }
+              }
+            },
+            "on_fail": {
+              "type": "minecraft:filtered",
+              "item_filter": {
+                "items": "minecraft:leather_chestplate",
+                "components": {
+                  "minecraft:item_model": "minecraft:air"
+                },
+                "predicates": {
+                  "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":7}}"
+                }
+              },
+              "on_pass": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:item_model": "minecraft:leather_chestplate",
+                  "minecraft:equippable": {
+                    "slot": "chest",
+                    "swappable": false,
+                    "asset_id": "minecraft:leather",
+                    "equip_sound": "minecraft:item.armor.equip_leather",
+                    "shearing_sound": "minecraft:item.shears.snip"
+                  }
+                }
+              },
+              "on_fail": {
+                "type": "minecraft:filtered",
+                "item_filter": {
+                  "items": "minecraft:leather_leggings",
+                  "components": {
+                    "minecraft:item_model": "minecraft:air"
+                  },
+                  "predicates": {
+                    "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":8}}"
+                  }
+                },
+                "on_pass": {
+                  "type": "minecraft:set_components",
+                  "components": {
+                    "minecraft:item_model": "minecraft:leather_leggings",
+                    "minecraft:equippable": {
+                      "slot": "legs",
+                      "swappable": false,
+                      "asset_id": "minecraft:leather",
+                      "equip_sound": "minecraft:item.armor.equip_leather",
+                      "shearing_sound": "minecraft:item.shears.snip"
+                    }
+                  }
+                },
+                "on_fail": {
+                  "type": "minecraft:filtered",
+                  "item_filter": {
+                    "items": "minecraft:leather_boots",
+                    "components": {
+                      "minecraft:item_model": "minecraft:air"
+                    },
+                    "predicates": {
+                      "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":9}}"
+                    }
+                  },
+                  "on_pass": {
+                    "type": "minecraft:set_components",
+                    "components": {
+                      "minecraft:item_model": "minecraft:leather_boots",
+                      "minecraft:equippable": {
+                        "slot": "feet",
+                        "swappable": false,
+                        "asset_id": "minecraft:leather",
+                        "equip_sound": "minecraft:item.armor.equip_leather",
+                        "shearing_sound": "minecraft:item.shears.snip"
+                      }
+                    }
+                  },
+                  "on_fail": {
+                    "type": "minecraft:filtered",
+                    "item_filter": {
+                      "items": "minecraft:gunpowder",
+                      "components": {
+                        "minecraft:item_model": "minecraft:air"
+                      },
+                      "predicates": {
+                        "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"cooling\":true}}"
+                      }
+                    },
+                    "on_pass": {
+                      "type": "minecraft:set_components",
+                      "components": {
+                        "minecraft:item_model": "minecraft:gunpowder"
+                      }
+                    },
+                    "on_fail": {
+                      "type": "minecraft:filtered",
+                      "item_filter": {
+                        "items": "minecraft:carrot_on_a_stick",
+                        "components": {
+                          "minecraft:item_model": "minecraft:air"
+                        },
+                        "predicates": {
+                          "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":4,\"echo\":true}}"
+                        }
+                      },
+                      "on_pass": {
+                        "type": "minecraft:set_components",
+                        "components": {
+                          "minecraft:item_model": "minecraft:wind_charge"
+                        }
+                      },
+                      "on_fail": {
+                        "type": "minecraft:filtered",
+                        "item_filter": {
+                          "items": "minecraft:carrot_on_a_stick",
+                          "components": {
+                            "minecraft:item_model": "minecraft:air"
+                          },
+                          "predicates": {
+                            "minecraft:custom_data": "{\"froststar\":{\"menu\":true}}"
+                          }
+                        },
+                        "on_pass": {
+                          "type": "minecraft:set_components",
+                          "components": {
+                            "minecraft:item_model": "minecraft:book"
+                          }
+                        },
+                        "on_fail": {
+                          "type": "minecraft:filtered",
+                          "item_filter": {
+                            "items": "minecraft:carrot_on_a_stick",
+                            "components": {
+                              "minecraft:item_model": "minecraft:air"
+                            },
+                            "predicates": {
+                              "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":11}}"
+                            }
+                          },
+                          "on_pass": {
+                            "type": "minecraft:set_components",
+                            "components": {
+                              "minecraft:item_model": "minecraft:amethyst_shard"
+                            }
+                          },
+                          "on_fail": {
+                            "type": "minecraft:filtered",
+                            "item_filter": {
+                              "items": "minecraft:carrot_on_a_stick",
+                              "components": {
+                                "minecraft:item_model": "minecraft:air"
+                              },
+                              "predicates": {
+                                "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":12}}"
+                              }
+                            },
+                            "on_pass": {
+                              "type": "minecraft:set_components",
+                              "components": {
+                                "minecraft:item_model": "minecraft:echo_shard"
+                              }
+                            },
+                            "on_fail": {
+                              "type": "minecraft:filtered",
+                              "item_filter": {
+                                "items": "minecraft:carrot_on_a_stick",
+                                "components": {
+                                  "minecraft:item_model": "minecraft:air"
+                                },
+                                "predicates": {
+                                  "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":13}}"
+                                }
+                              },
+                              "on_pass": {
+                                "type": "minecraft:set_components",
+                                "components": {
+                                  "minecraft:item_model": "minecraft:dragon_breath"
+                                }
+                              },
+                              "on_fail": {
+                                "type": "minecraft:filtered",
+                                "item_filter": {
+                                  "items": "minecraft:carrot_on_a_stick",
+                                  "components": {
+                                    "minecraft:item_model": "minecraft:air"
+                                  },
+                                  "predicates": {
+                                    "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":14}}"
+                                  }
+                                },
+                                "on_pass": {
+                                  "type": "minecraft:set_components",
+                                  "components": {
+                                    "minecraft:item_model": "minecraft:ender_eye"
+                                  }
+                                },
+                                "on_fail": {
+                                  "type": "minecraft:filtered",
+                                  "item_filter": {
+                                    "items": "minecraft:carrot_on_a_stick",
+                                    "components": {
+                                      "minecraft:item_model": "minecraft:air"
+                                    },
+                                    "predicates": {
+                                      "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":15}}"
+                                    }
+                                  },
+                                  "on_pass": {
+                                    "type": "minecraft:set_components",
+                                    "components": {
+                                      "minecraft:item_model": "minecraft:wither_skeleton_skull"
+                                    }
+                                  },
+                                  "on_fail": {
+                                    "type": "minecraft:filtered",
+                                    "item_filter": {
+                                      "items": "minecraft:carrot_on_a_stick",
+                                      "components": {
+                                        "minecraft:item_model": "minecraft:air"
+                                      },
+                                      "predicates": {
+                                        "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":1}}"
+                                      }
+                                    },
+                                    "on_pass": {
+                                      "type": "minecraft:set_components",
+                                      "components": {
+                                        "minecraft:item_model": "minecraft:breeze_rod"
+                                      }
+                                    },
+                                    "on_fail": {
+                                      "type": "minecraft:filtered",
+                                      "item_filter": {
+                                        "items": "minecraft:carrot_on_a_stick",
+                                        "components": {
+                                          "minecraft:item_model": "minecraft:air"
+                                        },
+                                        "predicates": {
+                                          "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":2}}"
+                                        }
+                                      },
+                                      "on_pass": {
+                                        "type": "minecraft:set_components",
+                                        "components": {
+                                          "minecraft:item_model": "minecraft:prismarine_shard"
+                                        }
+                                      },
+                                      "on_fail": {
+                                        "type": "minecraft:filtered",
+                                        "item_filter": {
+                                          "items": "minecraft:carrot_on_a_stick",
+                                          "components": {
+                                            "minecraft:item_model": "minecraft:air"
+                                          },
+                                          "predicates": {
+                                            "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":3}}"
+                                          }
+                                        },
+                                        "on_pass": {
+                                          "type": "minecraft:set_components",
+                                          "components": {
+                                            "minecraft:item_model": "minecraft:prismarine_crystals"
+                                          }
+                                        },
+                                        "on_fail": {
+                                          "type": "minecraft:filtered",
+                                          "item_filter": {
+                                            "items": "minecraft:carrot_on_a_stick",
+                                            "components": {
+                                              "minecraft:item_model": "minecraft:air"
+                                            },
+                                            "predicates": {
+                                              "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":4}}"
+                                            }
+                                          },
+                                          "on_pass": {
+                                            "type": "minecraft:set_components",
+                                            "components": {
+                                              "minecraft:item_model": "minecraft:ender_pearl"
+                                            }
+                                          },
+                                          "on_fail": {
+                                            "type": "minecraft:filtered",
+                                            "item_filter": {
+                                              "items": "minecraft:carrot_on_a_stick",
+                                              "components": {
+                                                "minecraft:item_model": "minecraft:air"
+                                              },
+                                              "predicates": {
+                                                "minecraft:custom_data": "{\"froststar\":{\"gear\":true,\"key\":5}}"
+                                              }
+                                            },
+                                            "on_pass": {
+                                              "type": "minecraft:set_components",
+                                              "components": {
+                                                "minecraft:item_model": "minecraft:nether_star"
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

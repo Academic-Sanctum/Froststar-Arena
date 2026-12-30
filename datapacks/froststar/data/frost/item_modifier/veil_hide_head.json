@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:equippable": {
+      "slot": "head",
+      "swappable": false
+    },
+    "minecraft:item_model": "minecraft:air"
+  }
+}

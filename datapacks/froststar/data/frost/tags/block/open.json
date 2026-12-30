@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:air",
+    "minecraft:water",
+    "minecraft:short_grass",
+    "minecraft:tall_grass",
+    "minecraft:fern",
+    "minecraft:large_fern",
+    "minecraft:vine",
+    "minecraft:snow",
+    "minecraft:seagrass",
+    "minecraft:tall_seagrass",
+    "#minecraft:small_flowers"
+  ]
+}

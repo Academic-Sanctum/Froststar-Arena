@@ -1,0 +1,1465 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 144,
+            "max": 145
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -100,
+            "max": 21
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 134,
+            "max": 144
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -99,
+            "max": 20
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 145,
+            "max": 155
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -99,
+            "max": 20
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 129,
+            "max": 134
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -98,
+            "max": 19
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 155,
+            "max": 160
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -98,
+            "max": 19
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 126,
+            "max": 129
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -97,
+            "max": 18
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 160,
+            "max": 163
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -97,
+            "max": 18
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 123,
+            "max": 126
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -96,
+            "max": 17
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 163,
+            "max": 166
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -96,
+            "max": 17
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 121,
+            "max": 123
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -95,
+            "max": 16
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 166,
+            "max": 168
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -95,
+            "max": 16
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 118,
+            "max": 121
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -94,
+            "max": 15
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 168,
+            "max": 171
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -94,
+            "max": 15
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 116,
+            "max": 118
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -93,
+            "max": 14
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 171,
+            "max": 173
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -93,
+            "max": 14
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 115,
+            "max": 116
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -92,
+            "max": 13
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 173,
+            "max": 174
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -92,
+            "max": 13
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 113,
+            "max": 115
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -91,
+            "max": 12
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 174,
+            "max": 176
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -91,
+            "max": 12
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 111,
+            "max": 113
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -90,
+            "max": 11
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 176,
+            "max": 178
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -90,
+            "max": 11
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 110,
+            "max": 111
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -89,
+            "max": 10
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 178,
+            "max": 179
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -89,
+            "max": 10
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 108,
+            "max": 110
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -88,
+            "max": 9
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 179,
+            "max": 181
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -88,
+            "max": 9
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 107,
+            "max": 108
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -87,
+            "max": 8
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 181,
+            "max": 182
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -87,
+            "max": 8
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 106,
+            "max": 107
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -86,
+            "max": 7
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 182,
+            "max": 183
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -86,
+            "max": 7
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 105,
+            "max": 106
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -85,
+            "max": 6
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 183,
+            "max": 184
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -85,
+            "max": 6
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 104,
+            "max": 105
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -84,
+            "max": 5
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 184,
+            "max": 185
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -84,
+            "max": 5
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 103,
+            "max": 104
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -83,
+            "max": 4
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 185,
+            "max": 186
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -83,
+            "max": 4
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 102,
+            "max": 103
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -82,
+            "max": 3
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 186,
+            "max": 187
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -82,
+            "max": 3
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 101,
+            "max": 102
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -81,
+            "max": 2
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 187,
+            "max": 188
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -81,
+            "max": 2
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 100,
+            "max": 101
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -80,
+            "max": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 188,
+            "max": 189
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -80,
+            "max": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 99,
+            "max": 100
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -79,
+            "max": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 189,
+            "max": 190
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -79,
+            "max": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 98,
+            "max": 99
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -78,
+            "max": -1
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 190,
+            "max": 191
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -78,
+            "max": -1
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 97,
+            "max": 98
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -77,
+            "max": -2
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 191,
+            "max": 192
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -77,
+            "max": -2
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 96,
+            "max": 97
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -76,
+            "max": -3
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 192,
+            "max": 193
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -76,
+            "max": -3
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 95,
+            "max": 96
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -74,
+            "max": -5
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 193,
+            "max": 194
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -74,
+            "max": -5
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 94,
+            "max": 95
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -73,
+            "max": -6
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 194,
+            "max": 195
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -73,
+            "max": -6
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 93,
+            "max": 94
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -71,
+            "max": -8
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 195,
+            "max": 196
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -71,
+            "max": -8
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 92,
+            "max": 93
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -69,
+            "max": -10
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 196,
+            "max": 197
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -69,
+            "max": -10
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 91,
+            "max": 92
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -68,
+            "max": -11
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 197,
+            "max": 198
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -68,
+            "max": -11
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 90,
+            "max": 91
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -66,
+            "max": -13
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 198,
+            "max": 199
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -66,
+            "max": -13
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 89,
+            "max": 90
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -63,
+            "max": -16
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 199,
+            "max": 200
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -63,
+            "max": -16
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 88,
+            "max": 89
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -61,
+            "max": -18
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 200,
+            "max": 201
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -61,
+            "max": -18
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 87,
+            "max": 88
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -58,
+            "max": -21
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 201,
+            "max": 202
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -58,
+            "max": -21
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 86,
+            "max": 87
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -55,
+            "max": -24
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 202,
+            "max": 203
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -55,
+            "max": -24
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 85,
+            "max": 86
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -50,
+            "max": -29
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 203,
+            "max": 204
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -50,
+            "max": -29
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 84,
+            "max": 85
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -40,
+            "max": -39
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": 204,
+            "max": 205
+          },
+          "y": {
+            "min": 62.7,
+            "max": 79.3
+          },
+          "z": {
+            "min": -40,
+            "max": -39
+          }
+        }
+      }
+    }
+  ]
+}

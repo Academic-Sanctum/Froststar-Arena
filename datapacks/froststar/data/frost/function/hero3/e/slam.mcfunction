@@ -1,0 +1,20 @@
+execute unless score #art fs.sys matches 1 run playsound minecraft:block.anvil.land player @a[distance=..28] ~ ~ ~ 0.57 1.13
+execute unless score #art fs.sys matches 1 run playsound minecraft:entity.zombie.attack_iron_door player @a[distance=..28] ~ ~ ~ 0.48 0.8
+particle minecraft:flame ~ ~1 ~ 0.21 0.22 0.21 0.056 10 force @a[distance=..36]
+particle minecraft:electric_spark ~ ~1 ~ 0.23 0.29 0.23 0.12 9 force @a[distance=..34]
+particle minecraft:dust{color:[1.0,0.882,0.655],scale:1.18} ~ ~1 ~ 0.28 0.25 0.28 0 7 force @a[distance=..36]
+particle minecraft:block{block_state:"minecraft:deepslate_bricks"} ~ ~0.7 ~ 0.36 0.43 0.36 0.21 20 force @a[distance=..36]
+particle minecraft:dust{color:[1.0,0.714,0.192],scale:1.29} ~0.83 ~0.12 ~0 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.882,0.655],scale:1.29} ~0.735 ~0.12 ~0.386 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.29,0.071],scale:1.29} ~0.471 ~0.12 ~0.683 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.714,0.192],scale:1.29} ~0.1 ~0.12 ~0.824 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.882,0.655],scale:1.29} ~-0.294 ~0.12 ~0.776 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.29,0.071],scale:1.29} ~-0.621 ~0.12 ~0.55 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.714,0.192],scale:1.29} ~-0.806 ~0.12 ~0.199 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.882,0.655],scale:1.29} ~-0.806 ~0.12 ~-0.199 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.29,0.071],scale:1.29} ~-0.621 ~0.12 ~-0.55 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.714,0.192],scale:1.29} ~-0.294 ~0.12 ~-0.776 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.882,0.655],scale:1.29} ~0.1 ~0.12 ~-0.824 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[0.953,0.29,0.071],scale:1.29} ~0.471 ~0.12 ~-0.683 0 0 0 0 1 force @a[distance=..42]
+particle minecraft:dust{color:[1.0,0.714,0.192],scale:1.29} ~0.735 ~0.12 ~-0.386 0 0 0 0 1 force @a[distance=..42]
+function frost:hero3/hit/wall

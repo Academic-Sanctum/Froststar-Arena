@@ -1,0 +1,3 @@
+playsound minecraft:item.mace.smash_ground player @a[distance=..28] ~ ~ ~ 0.6 0.94
+particle minecraft:block{block_state:"minecraft:magma_block"} ^ ^0.2 ^2 0.74 0.13 0.6 0.21 36 force @a[distance=..32]
+execute if score #art fs.sys matches 1 run summon minecraft:item_display ^ ^ ^1.9 {"item":{"id":"minecraft:paper","count":1,"components":{"minecraft:item_model":"frost:fx_jun"}},"item_display":"none","brightness":{"sky":15,"block":15},"shadow_radius":0.0,"view_range":1.0,"Tags":["fs.seal","fs.seal_hero3_a_slam"],"transformation":{"translation":[0.0,0.04,0.0],"scale":[1.1199999999999999,1.1199999999999999,0.02],"left_rotation":[0.707107,0.0,0.0,0.707107],"right_rotation":[0.0,0.0,0.0,1.0]}}

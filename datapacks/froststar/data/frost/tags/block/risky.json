@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "#frost:open",
+    "#minecraft:fire",
+    "#minecraft:campfires",
+    "minecraft:powder_snow",
+    "minecraft:magma_block",
+    "minecraft:cactus",
+    "minecraft:lava",
+    "minecraft:sweet_berry_bush",
+    "minecraft:bubble_column",
+    "minecraft:wither_rose",
+    "minecraft:pointed_dripstone",
+    "minecraft:nether_portal",
+    "minecraft:end_portal",
+    "minecraft:end_gateway",
+    "#minecraft:fences",
+    "#minecraft:walls",
+    "#minecraft:fence_gates"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:ice",
+    "minecraft:packed_ice_brick_wall",
+    "minecraft:packed_ice_brick_slab",
+    "minecraft:packed_ice_brick_stairs"
+  ]
+}

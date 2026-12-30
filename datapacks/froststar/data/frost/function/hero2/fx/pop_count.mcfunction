@@ -1,0 +1,1 @@
+$summon minecraft:text_display ~ ~2.36 ~ {Tags:["fs.pop"],billboard:"center",shadow:1b,background:0,view_range:0.7f,teleport_duration:2,text:[{"text":"$(beams)","color":"#E7BDFF","bold":true},{"text":"$(protection)−$(dmg)  ","color":"#F3F9FF","bold":true},{"text":"暗印 $(layers)/5","color":"#D8A0FF","bold":true},{"text":"   ♥ $(hp)","color":"#FF92B4"}]}

@@ -1,0 +1,6 @@
+execute if entity @s[tag=fs.hero3,scores={fs.plated=1..,fs.shield=1..}] run return 0
+function yan:r/blind
+execute unless score @s fs.root matches 1.. if entity @s[type=player] run attribute @s minecraft:movement_speed modifier add frost:bind -1 add_multiplied_total
+execute unless score @s fs.root matches 1.. if entity @s[type=player] run attribute @s minecraft:jump_strength modifier add frost:bind -1 add_multiplied_total
+scoreboard players set @s fs.root 40
+execute summon marker run function yan:r/cage

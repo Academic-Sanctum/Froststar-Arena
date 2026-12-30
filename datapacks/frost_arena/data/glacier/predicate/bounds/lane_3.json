@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "dimension": "minecraft:overworld",
+        "position": {
+          "x": {
+            "min": -30.72,
+            "max": -16.28
+          },
+          "y": {
+            "min": 64.6,
+            "max": 74.3
+          },
+          "z": {
+            "min": 58.3,
+            "max": 92.69
+          }
+        }
+      }
+    }
+  ]
+}

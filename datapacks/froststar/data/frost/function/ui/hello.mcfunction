@@ -1,0 +1,5 @@
+tag @s add fs.hello
+scoreboard players set @s frost 0
+scoreboard players enable @s frost
+tellraw @s [{"text":"❄  ","color":"#73E2FF"},{"text":"霜星斗场","color":"#F3F9FF","bold":true},{"text":"  ┃  ","color":"#9BAAC9"},{"text":"〔凛〕","color":"#73E2FF","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 21"},"hover_event":{"action":"show_text","value":{"text":"点击 · 凛","color":"#73E2FF"}}},{"text":"〔蚀〕","color":"#D3A5FF","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 22"},"hover_event":{"action":"show_text","value":{"text":"点击 · 蚀","color":"#D3A5FF"}}},{"text":"〔钧〕","color":"#FF984B","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 23"},"hover_event":{"action":"show_text","value":{"text":"点击 · 钧","color":"#FF984B"}}},{"text":"〔魇〕","color":"#FF8D9D","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 25"}},{"text":"〔打开菜单〕","color":"#73E2FF","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 1"},"hover_event":{"action":"show_text","value":{"text":"点击 · 打开菜单","color":"#73E2FF"}}}]
+function #frost:event/hello

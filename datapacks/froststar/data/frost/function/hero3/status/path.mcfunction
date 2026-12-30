@@ -1,0 +1,21 @@
+execute if score @s fs.liftup matches 20 positioned ~ ~0.57 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 19 positioned ~ ~1.08 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 18 positioned ~ ~1.53 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 17 positioned ~ ~1.92 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 16 positioned ~ ~2.25 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 15 positioned ~ ~2.52 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 14 positioned ~ ~2.73 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 13 positioned ~ ~2.88 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 12 positioned ~ ~2.97 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 11 positioned ~ ~3.00 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 10 positioned ~ ~2.97 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 9 positioned ~ ~2.88 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 8 positioned ~ ~2.73 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 7 positioned ~ ~2.52 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 6 positioned ~ ~2.25 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 5 positioned ~ ~1.92 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 4 positioned ~ ~1.53 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 3 positioned ~ ~1.08 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 2 positioned ~ ~0.57 ~ run return run function frost:hero3/status/place
+execute if score @s fs.liftup matches 1 positioned ~ ~0.00 ~ run return run function frost:hero3/status/place
+function frost:hero3/status/ground

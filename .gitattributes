@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.mcfunction text eol=lf
+*.mcmeta text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.dat binary
+*.mca binary
+*.png binary
+*.ogg binary
+*.zip binary

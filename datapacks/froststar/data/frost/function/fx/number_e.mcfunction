@@ -1,0 +1,1 @@
+$summon minecraft:text_display ~ ~2.35 ~ {Tags:["fs.pop"],billboard:"center",shadow:1b,background:0,view_range:0.7f,teleport_duration:2,text:[{"text":"护盾  −$(dmg)","color":"#C6A6FF","bold":true},{"text":"   ♥ $(hp)","color":"#FF92B4"}]}

@@ -1,0 +1,2 @@
+scoreboard players set @s fs.duel 3
+tellraw @s [{"text":"请站上平地，面向至少 5 格的开阔处。  ","color":"#FFD57A"},{"text":"〔再试一次〕","color":"#73E2FF","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 16"},"hover_event":{"action":"show_text","value":{"text":"点击 · 再试一次","color":"#73E2FF"}}},{"text":"〔退出〕","color":"#FF92B4","bold":true,"click_event":{"action":"run_command","command":"/trigger frost set 9"},"hover_event":{"action":"show_text","value":{"text":"点击 · 退出","color":"#FF92B4"}}}]
