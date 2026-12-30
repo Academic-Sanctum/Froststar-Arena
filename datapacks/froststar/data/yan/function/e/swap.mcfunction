@@ -8,6 +8,12 @@ kill @e[type=marker,tag=yn.origin]
 # 换位后的镜像先停半秒，再从新位置索敌。
 scoreboard players set @e[tag=yn.link,limit=1] yn.chase 0
 scoreboard players set @e[tag=yn.link,limit=1] yn.delay 10
+scoreboard players set @e[tag=yn.link,limit=1] fs.dodge 0
+scoreboard players set @e[tag=yn.link,limit=1] fs.gap 10
+scoreboard players set @e[tag=yn.link,limit=1] fs.alert 0
+scoreboard players set @e[tag=yn.link,limit=1] fs.air 12
+scoreboard players set @e[tag=yn.link,limit=1] yn.phase 0
+execute as @e[tag=yn.link,limit=1] at @s unless function yan:w/grounded run scoreboard players set @s yn.phase 8
 execute at @s run function yan:fx/arrive
 function frost:veil/start
 scoreboard players set @s fs.veil 16

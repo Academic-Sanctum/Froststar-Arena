@@ -1,5 +1,5 @@
 rotate @s ~ ~
-execute unless entity @e[tag=yn.pick,distance=..2.3] run scoreboard players set @s yn.chase 1
+function yan:w/tactic
 execute if entity @e[tag=yn.pick,distance=..3.5] run return run function yan:w/strike
 execute if score @s fs.q matches 1.. run return 0
 # 只有这名镜像发射飞刀。沿用镜像弹道与伤害，不消耗主人的 Q 或标记。
