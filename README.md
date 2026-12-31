@@ -1,10 +1,10 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.19](releases/1.0.19.md)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.20](releases/1.0.20.md)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-普攻冷却时，第一格和手中的武器保持原样。准心下方的进度条按英雄配色，凛为冰蓝、蚀为紫色、钧为橙金、魇为绯红。[查看配色和已有世界更新方法](releases/1.0.19.md)。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.19.zip)、[材质包](dist/Froststar-Art-1.0.19.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.19.html)。
+普攻冷却时，第一格和手中的武器保持原样。准心下方的进度条按英雄配色，凛为冰蓝、蚀为紫色、钧为橙金、魇为绯红。[查看冷却条配色](releases/1.0.19.md)。凛的星霜杖和魇的短刀在第一人称下采用相同的持握角度。[已有 v1.0.19 世界只需更新材质包](releases/1.0.20.md#安装)。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.20.zip)、[材质包](dist/Froststar-Art-1.0.20.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.20.html)。
 
 | 已公开的 v1.0.3 | 适用场景 |
 | --- | --- |
