@@ -53,7 +53,7 @@ execute if score @s fs.iceguard matches 3 run data modify storage frost:tmp bar.
 data modify storage frost:tmp bar.combo set value ""
 execute if score @s fs.chain_t matches 1.. if score @s fs.chain matches 1 run data modify storage frost:tmp bar.combo set value "  连击 1/3"
 execute if score @s fs.chain_t matches 1.. if score @s fs.chain matches 2 run data modify storage frost:tmp bar.combo set value "  连击 2/3"
-execute if score @s fs.haste matches 1.. run data modify storage frost:tmp bar.combo set value "  二击加速 +10%"
+execute if score @s fs.haste matches 1.. run data modify storage frost:tmp bar.combo set value "  二击加速 +20%"
 execute if score @s fs.reward matches 1.. run data modify storage frost:tmp bar.combo set value "  +10 血 +10 蓝"
 data modify storage frost:tmp frost_row set value []
 execute if entity @s[tag=fs.iced] run function frost:rime/hud
