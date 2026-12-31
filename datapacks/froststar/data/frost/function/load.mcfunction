@@ -132,7 +132,6 @@ scoreboard objectives add fs.pit dummy
 scoreboard objectives add fs.plated dummy
 scoreboard objectives add fs.chargeup dummy
 scoreboard objectives add fs.forgecnt dummy
-scoreboard objectives add fs.forgetime dummy
 scoreboard objectives add fs.daze dummy
 scoreboard objectives add fs.burn dummy
 scoreboard objectives add fs.burner dummy

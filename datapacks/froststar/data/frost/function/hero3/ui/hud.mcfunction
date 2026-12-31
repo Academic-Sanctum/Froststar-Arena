@@ -48,8 +48,8 @@ execute if score @s fs.reward matches 1.. run data modify storage frost:tmp bar.
 data modify storage frost:tmp frost_row set value []
 execute if entity @s[tag=fs.iced] run function frost:rime/hud
 data modify storage frost:tmp bar.jun set value ""
-execute if score @s fs.forgecnt matches 1 run data modify storage frost:tmp bar.jun set value "  右键一击"
-execute if score @s fs.forgecnt matches 2 run data modify storage frost:tmp bar.jun set value "  右键下击击飞"
+execute if score @s fs.forgecnt matches 1 run data modify storage frost:tmp bar.jun set value "  右键 1/3"
+execute if score @s fs.forgecnt matches 2 run data modify storage frost:tmp bar.jun set value "  右键 2/3 · 下次命中击飞"
 data modify storage frost:tmp bar.guard set value ""
 execute if score @s fs.pit matches 1.. run data modify storage frost:tmp bar.guard set value "  斗场"
 data modify storage frost:tmp bar.temp set value "热量 "

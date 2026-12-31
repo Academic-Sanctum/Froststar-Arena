@@ -1,18 +1,18 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.3](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.3)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.4](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.4)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-**本次 v1.0.3 更新了全部三个下载文件。** 已有世界请同时更新两个数据包和内置材质。[查看升级方法和完整更新说明](releases/1.0.3.md#下载与更新)
+**v1.0.4 · 钧的右键冷却缩短至 1 秒。** 每累计命中 3 次，第三锤额外造成 6 点伤害并击飞敌人。两次命中之间没有时间限制。[查看已有世界的更新方法](releases/1.0.4.md#下载与更新)
 
 选好英雄即可穿上双层盔甲，在大厅试挥武器。边走边施法时，攻击和特效会跟随出手位置。普攻冷却期间保留武器，准心下方显示[四种颜色的进度条](docs/images/attack-colors.png)。凛的普攻冷却缩短到 1.5 秒，第二击命中后加速 20%，持续 1 秒。蓄满后继续按住，冰光和雪花仍会环绕角色。
 
-| 下载 v1.0.3 | 适用场景 |
+| 下载 v1.0.4 | 适用场景 |
 | --- | --- |
-| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.3/Froststar-Arena-1.0.3.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
-| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.3/Froststar-Exporter-1.0.3.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
-| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.3/Froststar-Art-1.0.3.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
+| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.4/Froststar-Arena-1.0.4.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
+| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.4/Froststar-Exporter-1.0.4.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
+| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.4/Froststar-Art-1.0.4.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
 
 ## 第一次开局
 
@@ -46,7 +46,7 @@
 <details>
 <summary><strong>钧 · 熔铁领主</strong>　近战开团　生命 130　移速 75%</summary>
 
-钩锁能拉人，也能把自己带上高台。用护盾吃下反击，再朝墙壁冲锋，借过热强化技能。
+钩锁能拉人，也能把自己带上高台。右键命中两次后，可以先用左键震地。等 2.5 秒冷却结束，下一次右键命中仍能击飞。
 
 [查看钧的技能与连招 →](docs/heroes/jun.md)
 

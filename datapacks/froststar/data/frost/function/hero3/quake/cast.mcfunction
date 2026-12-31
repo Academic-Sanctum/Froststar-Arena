@@ -1,6 +1,4 @@
 scoreboard players set @s fs.a 50
-# 共享冷却期间保留右键原有连击窗口，左键不叠层、不刷新三秒窗口。
-execute if score @s fs.forgecnt matches 1..2 if score @s fs.forgetime matches 1.. run scoreboard players operation @s fs.forgetime += @s fs.a
 scoreboard players set @s fs.lock 4
 scoreboard players set @s fs.grace 0
 scoreboard players set @s fs.hud 0

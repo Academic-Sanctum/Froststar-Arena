@@ -1,5 +1,5 @@
 execute if score @s fs.a matches 1.. run return 0
-scoreboard players set @s fs.a 24
+scoreboard players set @s fs.a 20
 scoreboard players set @s fs.lock 4
 scoreboard players set @s fs.note 0
 scoreboard players set @s fs.grace 0
