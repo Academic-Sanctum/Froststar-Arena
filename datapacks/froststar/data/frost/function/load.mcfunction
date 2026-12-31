@@ -102,6 +102,7 @@ scoreboard objectives add fs.cross dummy
 scoreboard objectives add fs.raised dummy
 scoreboard objectives add fs.charge dummy
 scoreboard objectives add fs.iceguard dummy
+scoreboard objectives add fs.ice_t dummy
 scoreboard objectives add fs.channel dummy
 scoreboard players set #3 fs.sys 3
 scoreboard players set #8 fs.sys 8

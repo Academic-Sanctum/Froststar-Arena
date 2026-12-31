@@ -3,6 +3,7 @@ execute if entity @s[tag=yn.hero] run function yan:cleanup
 function frost:hero3/clear
 function frost:rime/clear_target
 scoreboard players set @s fs.iceguard 0
+scoreboard players set @s fs.ice_t 0
 tag @s remove fs.guarded
 scoreboard players set @s fs.chain 0
 scoreboard players set @s fs.chain_t 0

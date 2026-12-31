@@ -17,6 +17,5 @@ execute if score #aura fs.sys matches 12 at @s rotated 67.5 0 run function frost
 execute if score #aura fs.sys matches 14 at @s rotated 78.75 0 run function frost:charge/aura
 execute if score @s fs.channel matches 2 if score @s fs.charge matches 24.. run return run function frost:charge/ready
 execute if score @s fs.channel matches 3 if score @s fs.charge matches 8.. run return run function frost:charge/ready
-execute if score @s fs.channel matches 5 if score @s fs.charge matches 10.. run return run function frost:charge/ready
 scoreboard players add @s fs.charge 1
 function frost:charge/frame

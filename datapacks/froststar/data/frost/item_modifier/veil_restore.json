@@ -386,7 +386,7 @@
                                           "on_fail": {
                                             "type": "minecraft:filtered",
                                             "item_filter": {
-                                              "items": "minecraft:stick",
+                                              "items": "minecraft:carrot_on_a_stick",
                                               "components": {
                                                 "minecraft:item_model": "minecraft:air"
                                               },

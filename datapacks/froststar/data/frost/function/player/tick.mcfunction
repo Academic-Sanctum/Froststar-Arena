@@ -2,6 +2,7 @@
 execute if score @s fs.ai matches 1.. run function frost:ai/owner
 execute if score @s fs.duel matches 1.. run return 0
 execute if score @s fs.ko matches 1.. run return run function frost:player/down
+execute if entity @s[type=player,tag=fs.play,tag=!fs.hero2,tag=!fs.hero3,tag=!yn.hero] run function frost:iceguard/tick
 execute if score @s fs.linger matches 1.. run scoreboard players remove @s fs.linger 1
 execute if entity @s[tag=fs.boosted] run function frost:buff/tick
 execute if score @s fs.a matches 1.. run scoreboard players remove @s fs.a 1
