@@ -1,19 +1,20 @@
-execute unless score @s fs.gap matches 1.. if entity @e[tag=fs.node,distance=..11,limit=1] run function yan:w/sense
-execute if score @s fs.dodge matches 1.. run return run function yan:w/evade
+execute unless score @s fs.gap matches 1.. if entity @e[tag=fs.node,distance=..13,limit=1] run function yan:w/sense
+# 看见飞行物后先维持原动作，反应过来才尝试小步横移。
+execute if score @s fs.dodge matches 1..5 run return run function yan:w/evade
+execute if score @s fs.dodge matches 6.. run scoreboard players remove @s fs.dodge 1
 execute if entity @e[tag=yn.hazard,limit=1] facing entity @e[tag=yn.hazard,limit=1] feet rotated ~180 0 run return run function yan:w/escape
-execute unless score @s yn.chase matches 1.. run return 0
-execute if score @s yn.chase matches 1 run return run function yan:w/walk
-execute if score @s yn.chase matches 5 run return run function yan:w/walk
-# 战斗时不定期换边，左右分身独立决策。
 scoreboard players remove @s fs.step 1
 execute if score @s fs.step matches ..0 run function yan:w/turn
-# 分身距离过近时，沿敌人两侧分开，不在同一路线上追击。
-execute positioned ^1.9 ^ ^ if entity @e[type=mannequin,tag=yn.mirror,tag=!yn.moving,tag=!yn.removed,distance=..2.12] run scoreboard players set @s fs.turn 1
-execute positioned ^-1.9 ^ ^ if entity @e[type=mannequin,tag=yn.mirror,tag=!yn.moving,tag=!yn.removed,distance=..2.12] run scoreboard players set @s fs.turn -1
-execute unless score @s fs.air matches 1.. unless score @s yn.phase matches 1.. unless score @s fs.chill matches 1.. run function yan:w/jump
-execute if score @s yn.chase matches 4 if score @s fs.turn matches -1 rotated ~-143 0 run return run function yan:w/walk
-execute if score @s yn.chase matches 4 rotated ~143 0 run return run function yan:w/walk
-execute if score @s yn.chase matches 3 if score @s fs.turn matches -1 rotated ~-87 0 run return run function yan:w/walk
-execute if score @s yn.chase matches 3 rotated ~87 0 run return run function yan:w/walk
-execute if score @s yn.chase matches 2 if score @s fs.turn matches -1 rotated ~-24 0 run return run function yan:w/walk
-execute if score @s yn.chase matches 2 rotated ~24 0 run return run function yan:w/walk
+# 靠拢时各让开一侧。只在长距离追击时偶尔跳，遇台阶仍可随时起跳。
+execute if score @s yn.chase matches 2.. if entity @e[tag=yn.mirror,tag=!yn.moving,tag=!yn.removed,distance=..2.5] run function yan:w/separate
+execute if score @s yn.chase matches 7 unless score @s fs.air matches 1.. unless score @s yn.phase matches 1.. unless score @s fs.chill matches 1.. run function yan:w/jump
+function yan:w/pace
+execute unless score @s yn.carry matches 1.. run return 0
+execute if score @s fs.plan matches 4 if score @s fs.turn matches -1 rotated ~-153 0 run return run function yan:w/walk
+execute if score @s fs.plan matches 4 rotated ~153 0 run return run function yan:w/walk
+execute if score @s fs.plan matches 3 if score @s fs.turn matches -1 rotated ~-84 0 run return run function yan:w/walk
+execute if score @s fs.plan matches 3 rotated ~84 0 run return run function yan:w/walk
+execute if score @s fs.plan matches 1 run return run function yan:w/walk
+execute if score @s fs.plan matches 5 run return run function yan:w/walk
+execute if score @s fs.turn matches -1 rotated ~-12 0 run return run function yan:w/walk
+execute rotated ~12 0 run function yan:w/walk

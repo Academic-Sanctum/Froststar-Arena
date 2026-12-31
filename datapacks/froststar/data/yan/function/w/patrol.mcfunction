@@ -1,6 +1,4 @@
+# 只在巡走起步时选一个方向。保持到停步，以免每四刻扭头。
+execute unless score @s fs.plan matches 5 if score @s fs.turn matches -1 rotated as @s run rotate @s ~-27 0
+execute unless score @s fs.plan matches 5 if score @s fs.turn matches 1 rotated as @s run rotate @s ~27 0
 scoreboard players set @s yn.chase 5
-execute if entity @a[tag=yn.master,distance=..2.5] run return run rotate @s ~180 0
-execute if entity @a[tag=yn.master,distance=4..] if score @s fs.turn matches -1 run return run rotate @s ~-56 0
-execute if entity @a[tag=yn.master,distance=4..] run return run rotate @s ~56 0
-execute if score @s fs.turn matches -1 run return run rotate @s ~-88 0
-rotate @s ~88 0

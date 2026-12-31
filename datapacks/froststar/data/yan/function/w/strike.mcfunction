@@ -1,7 +1,8 @@
 execute if score @s fs.a matches 1.. run return 0
 execute if score @a[tag=yn.master,limit=1] yn.backcd matches 1.. run return 0
 scoreboard players set @s fs.a 24
-scoreboard players set @s fs.alert 13
+swing @s mainhand
+execute store result score @s fs.alert run random value 6..9
 scoreboard players set @s yn.chase 4
 execute rotated ~ 0 run function yan:fx/slash
 particle minecraft:sweep_attack ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..32]

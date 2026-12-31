@@ -10,10 +10,10 @@ execute if score @s fs.air matches 1.. run scoreboard players remove @s fs.air 1
 execute if entity @s[tag=fs.airhammer] run return 0
 # 半空被定身或眩晕时仍会落地。击飞期间由钧的轨迹函数接管。
 execute if score @s yn.phase matches 1.. run function yan:w/arc
-execute if entity @s[tag=fs.stunned] run return 0
+execute if entity @s[tag=fs.stunned] run return run function yan:w/brake
 tag @s add yn.moving
 scoreboard players remove @s yn.delay 1
 execute if score @s yn.delay matches ..0 at @s run function yan:w/think
-execute if score @s fs.root matches 1.. run scoreboard players set @s fs.dodge 0
+execute if score @s fs.root matches 1.. run function yan:w/brake
 execute unless entity @s[tag=yn.removed] unless score @s fs.root matches 1.. at @s rotated ~ 0 run function yan:w/steer
 tag @s remove yn.moving
