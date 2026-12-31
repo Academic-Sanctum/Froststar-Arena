@@ -35,6 +35,8 @@ execute as @a[tag=fs.aiming] at @s run function frost:charge/tick
 execute as @e[type=marker,tag=fs.point] unless score @s fs.stamp = #clock fs.sys run kill @s
 execute as @e[type=minecraft:armor_stand,tag=fs.dummy] at @s run function frost:practice/tick
 execute as @e[type=minecraft:mannequin,tag=fs.bot] at @s run function frost:ai/tick
+# 在镜像和陪练转向后、玩家出招前固定二段飞刀的目标。
+execute as @e[type=marker,tag=yn.q_pin] at @s run function yan:q/hold
 execute as @a[tag=fs.quake_key] at @s if function frost:hero3/quake/ready rotated ~ 0 run function frost:origin/run {action:"frost:hero3/quake/cast"}
 tag @a[tag=fs.quake_key] remove fs.quake_key
 execute as @a[tag=yn.stab_key] at @s if function yan:stab/ready rotated ~ 0 run function yan:stab/start
