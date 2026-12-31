@@ -4,15 +4,19 @@
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-**v1.0.5 · 钧的 Q「炽热钩锁」最远可钩 15 格，W「熔岩铠甲」冷却改为 15 秒。** [查看已有世界的更新方法](releases/1.0.5.md#下载与更新)
+**v1.0.5 · 四英雄专属徽章与黑金分格条**　[查看已有世界的更新方法](releases/1.0.5.md#下载与更新)
+
+快捷栏上方的红条显示生命，蓝条显示法力。每条分为 10 格，中间的大金扣标出 50%。换英雄时，中央徽章和生命上限会一起变化。钧的 Q「炽热钩锁」最远可钩 15 格，W「熔岩铠甲」冷却为 15 秒。
+
+![凛的冰冠、蚀的兜帽、钧的战盔和魇的狐面，以及各自的生命与法力条](docs/images/hero-bars.png)
 
 选好英雄即可穿上双层盔甲，在大厅试挥武器。边走边施法时，攻击和特效会跟随出手位置。普攻冷却期间保留武器，准心下方显示[四种颜色的进度条](docs/images/attack-colors.png)。凛的普攻消耗 10 点法力，造成 8 点伤害，冷却 1.2 秒，第二击命中后加速 20%，持续 1 秒。Q 蓄力条的金线变绿时，即可松手发射。
 
-| 下载 v1.0.5 | 适用场景 |
+| 下载 v1.0.5（含新版界面） | 适用场景 |
 | --- | --- |
-| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Arena-1.0.5.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
-| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Exporter-1.0.5.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
-| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Art-1.0.5.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
+| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Arena-1.0.5-HUD.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
+| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Exporter-1.0.5-HUD.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
+| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Art-1.0.5-HUD.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
 
 ## 第一次开局
 
@@ -94,7 +98,7 @@
 
 凛的冰冠、蚀的兜帽、钧的铜盔和魇的狐面都有独立外层。开启皮肤自定义中的「帽子」可看到完整头饰。胸甲、护膝与战靴从衣料上凸起。原版双臂只有一层装备，肩甲与护腕之间会露出玩家皮肤。图中使用示例皮肤和离线灯光。
 
-完整世界在 `resourcepacks/resources.zip` 内置同版材质。联机玩家把独立 ZIP 原样放入客户端 `resourcepacks/`，在「选项 → 资源包」启用并移到上方。遇到紫黑方格时，确认版本一致，退出到标题画面后重新进入。
+完整世界在 `resourcepacks/resources.zip` 内置同版材质。分格条需要世界数据包和客户端材质包共同生效。客户端未启用新版材质时，动作栏仍会显示原有文字。联机玩家把独立 ZIP 原样放入客户端 `resourcepacks/`，在「选项 → 资源包」启用并移到上方。遇到紫黑方格时，确认版本一致，退出到标题画面后重新进入。
 
 武器、技能、补给与手册使用 16×16 物品图标。冷却中的图标左上角有沙漏，二段技能用金色标记。新包不再替换任何方块，请停用旧版霜星材质包，避免旧贴图继续生效。快捷栏和顶部血条仍是全局界面材质，独立启用后也会在其他世界显示。
 
@@ -109,7 +113,7 @@
 
 ![魇的绯镜套装、技能图标及二段状态](docs/images/yan.png)
 
-![四位英雄的快捷栏、技能冷却、血条和准心蓄力条](docs/images/hud.png)
+![快捷栏、技能冷却和准心蓄力条示意，生命与法力条以本页顶部的新版预览为准](docs/images/hud.png)
 
 </details>
 

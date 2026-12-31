@@ -2,5 +2,5 @@
 execute if score @s fs.hud matches 1.. run return 0
 scoreboard players set @s fs.hud 16
 function frost:charge/frame_1
-execute if score @s fs.channel matches 2 run title @s actionbar {"text":"Q  ·  弹速 150%  /  松手发射","color":"#73E2FF"}
-execute if score @s fs.channel matches 3 run title @s actionbar {"text":"W  ·  松手布阵","color":"#8FF6CB"}
+execute if score @s fs.channel matches 2 run function fshud:msg/frost/charge/ready_4
+execute if score @s fs.channel matches 3 run function fshud:msg/frost/charge/ready_5
