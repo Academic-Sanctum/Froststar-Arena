@@ -7,6 +7,8 @@ execute if score @s fs.alert matches 1.. run scoreboard players remove @s fs.ale
 execute if score @s fs.gap matches 1.. run scoreboard players remove @s fs.gap 1
 execute if score @s fs.air matches 1.. run scoreboard players remove @s fs.air 1
 
+execute if score @s yn.mark matches 1.. run scoreboard players remove @s yn.mark 1
+execute if score @s yn.swing matches 1.. run scoreboard players remove @s yn.swing 1
 execute if entity @s[tag=fs.airhammer] run return 0
 # 半空被定身或眩晕时仍会落地。击飞期间由钧的轨迹函数接管。
 execute if score @s yn.phase matches 1.. run function yan:w/arc

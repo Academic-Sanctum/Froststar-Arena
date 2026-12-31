@@ -14,6 +14,7 @@ scoreboard players set @e[tag=yn.link,limit=1] fs.alert 0
 scoreboard players set @e[tag=yn.link,limit=1] yn.carry 0
 scoreboard players set @e[tag=yn.link,limit=1] fs.plan 0
 scoreboard players set @e[tag=yn.link,limit=1] yn.target 0
+scoreboard players set @e[tag=yn.link,limit=1] yn.mark 0
 scoreboard players set @e[tag=yn.link,limit=1] fs.idle 35
 scoreboard players set @e[tag=yn.link,limit=1] fs.air 22
 scoreboard players set @e[tag=yn.link,limit=1] yn.phase 0

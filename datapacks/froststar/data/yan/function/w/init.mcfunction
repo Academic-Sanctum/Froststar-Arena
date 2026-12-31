@@ -18,6 +18,8 @@ execute store result score @s fs.idle run random value 34..63
 scoreboard players set @s yn.carry 0
 scoreboard players set @s fs.plan 0
 scoreboard players set @s yn.target 0
+scoreboard players set @s yn.mark 0
+scoreboard players set @s yn.swing 0
 scoreboard players set @s fs.dodge 0
 scoreboard players set @s fs.gap 0
 scoreboard players set @s fs.alert 0
