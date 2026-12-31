@@ -12,11 +12,11 @@
 
 选好英雄即可穿上双层盔甲，在大厅试挥武器。边走边施法时，攻击和特效会跟随出手位置。普攻冷却期间保留武器，准心下方显示[四种颜色的进度条](docs/images/attack-colors.png)。凛的普攻消耗 8 点法力，造成 8 点伤害，冷却 1.2 秒，第二击命中后加速 20%，持续 1 秒。Q 蓄力条的金线变绿时，即可松手发射。
 
-| 下载 v1.0.5（Rin，含新版界面） | 适用场景 |
+| 下载 v1.0.5 | 适用场景 |
 | --- | --- |
-| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Arena-1.0.5-Rin.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
-| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Exporter-1.0.5-Rin.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
-| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Art-1.0.5-Rin.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
+| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Arena-1.0.5.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
+| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Exporter-1.0.5.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
+| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Art-1.0.5.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
 
 ## 第一次开局
 
