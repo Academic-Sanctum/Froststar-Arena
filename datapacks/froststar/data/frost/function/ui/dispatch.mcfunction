@@ -1,6 +1,9 @@
 scoreboard players operation @s fs.temp = @s frost
 scoreboard players set @s frost 0
 scoreboard players enable @s frost
+execute if score @s fs.temp matches 9 if entity @s[tag=fs.spectating,tag=!fs.play] run return run function #frost:event/watch
+execute if score @s fs.temp matches 17..19 if score #arena fs.sys matches 1 run return run function #frost:event/watch
+execute if score @s fs.temp matches 17..19 run return run tellraw @s {"text":"观战需要配套的霜星斗场地图。","color":"#FFD57A"}
 execute if score @s fs.temp matches 25 run return run function frost:roster/choose
 execute if score @s fs.temp matches 21..23 run return run function frost:roster/choose
 execute if score @s fs.temp matches 12..14 run return run function frost:ai/select

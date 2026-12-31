@@ -2,6 +2,7 @@ execute if entity @s[type=player,tag=fs.iced] run attribute @s minecraft:movemen
 execute if entity @s[tag=fs.dark_own] run function frost:hero2/mark/dim
 tag @s add fs.q_active
 scoreboard players set @s fs.reveal 60
+function frost:stats/mark {kind:"q"}
 scoreboard players set @s fs.qctrl 40
 function frost:control/apply_glowing
 function frost:control/apply_blindness

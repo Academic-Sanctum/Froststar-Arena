@@ -1,6 +1,8 @@
-execute in minecraft:overworld as @e[type=text_display,tag=gl.sign,tag=!gl.duo,x=0.5,y=77.9,z=31.5,distance=..0.08] if data entity @s {text:{text:"1 至 5 选技能    /    右键施法"}} run function glacier:sign/lobby
+execute in minecraft:overworld as @e[type=text_display,tag=gl.sign,tag=!gl.side_entry,x=0.5,y=77.9,z=31.5,distance=..0.08] run function glacier:sign/lobby
 execute in minecraft:overworld as @e[type=text_display,tag=gl.sign,tag=!gl.duo,x=-25,y=67.4,z=58,dx=51,dy=0,dz=0] if data entity @s {text:{text:"1 挂印     2 引爆     3 定身     4 闪现     5 寒潮"}} run function glacier:sign/range
 scoreboard players set #sec gl.ctrl 0
+title @a[tag=fs.spectating,tag=!fs.play] actionbar {"text":"自由旁观    ·    左键跟随    ·    /trigger frost 返回菜单","color":"#8FF6CB"}
+execute if score #teams gl.ctrl matches 0 if entity @a[tag=fs.paused,scores={fs.side=2..3}] run function glacier:round/survivors
 execute as @a[gamemode=adventure] unless items entity @s hotbar.8 * run function glacier:book
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{froststar:{menu:1b}}] run kill @s
 execute unless entity @a[tag=fs.play,scores={fs.side=2..3}] run scoreboard players set Red gl.teams 0

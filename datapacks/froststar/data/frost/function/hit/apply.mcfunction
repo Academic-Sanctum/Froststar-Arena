@@ -1,4 +1,6 @@
 # 对战生命与原版 Health 独立。护盾先扣，伤害永远不会调用 /damage。
+# 防止同一轮多段命中在击破之后再次结算目标。
+execute if entity @s[type=player] if score @s fs.ko matches 1.. run return 0
 tag @s remove fs.guarded
 scoreboard players set @s fs.out 100
 scoreboard players set @e[tag=fs.source,limit=1] fs.out 100
@@ -17,6 +19,7 @@ execute if score @s fs.iceguard matches 1.. if score @s fs.dmg matches 1.. run f
 scoreboard players operation @s fs.value = @s fs.dmg
 execute if score @s fs.shield matches 1.. run function frost:hit/absorb
 execute if entity @s[tag=fs.hero3,scores={fs.plated=1..}] run function frost:hero3/w/absorb
+execute if score @s fs.dmg matches 1.. if score @s fs.hp matches 1.. unless entity @s[tag=fs.dummy] run function frost:stats/damage
 scoreboard players operation @s fs.hp -= @s fs.dmg
 execute if score @s fs.hp matches ..-1 run scoreboard players set @s fs.hp 0
 execute unless entity @s[tag=fs.rin_basic] if score #art fs.sys matches 1 run execute as @a[tag=fs.source,tag=!yn.hero] unless score @s fs.snd = #clock fs.sys run function frost:art/impact

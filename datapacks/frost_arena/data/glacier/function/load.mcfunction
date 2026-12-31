@@ -1,3 +1,4 @@
+scoreboard players set #arena fs.sys 1
 scoreboard objectives add gl.loot dummy
 scoreboard objectives add gl.cd dummy
 scoreboard objectives add gl.age dummy
@@ -5,7 +6,7 @@ scoreboard objectives add gl.ctrl dummy
 scoreboard objectives add gl.hub dummy
 scoreboard objectives add gl.pad dummy
 scoreboard objectives add gl.ffa dummy {"text":"自由混战  /  先得 5 分","color":"#C6A6FF","bold":true}
-scoreboard objectives add gl.teams dummy {"text":"双队对决  /  先得 5 分","color":"#FFD57A","bold":true}
+scoreboard objectives add gl.teams dummy
 scoreboard objectives modify fs.hp displayname {"text":"♥","color":"#FF92B4"}
 scoreboard objectives setdisplay below_name fs.hp
 scoreboard players add #ffa gl.ctrl 0
@@ -51,3 +52,11 @@ scoreboard objectives add gl.hall trigger
 scoreboard objectives add gl.pick dummy
 scoreboard objectives add gl.swing dummy
 scoreboard objectives add gl.trace dummy
+scoreboard players add #locked gl.ctrl 0
+scoreboard players add #wipe gl.ctrl 0
+team add gl.camera {"text":"团战旁观","color":"#FFD57A"}
+team modify gl.camera color yellow
+scoreboard objectives setdisplay sidebar.team.yellow gl.teams
+scoreboard objectives modify gl.teams displayname {"text":"团战  /  先胜 5 回合","color":"#FFD57A","bold":true}
+scoreboard players set @a[tag=fs.play,scores={fs.side=1}] fs.view 1
+scoreboard players set @a[tag=fs.play,scores={fs.side=2..3}] fs.view 2

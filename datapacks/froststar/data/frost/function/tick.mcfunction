@@ -3,7 +3,7 @@ scoreboard players add #clock fs.sys 1
 execute as @a[tag=!fs.hello] at @s run function frost:ui/hello
 execute as @a[scores={fs.logout=1..}] at @s run function frost:player/reconnect
 execute as @a[tag=fs.play,scores={fs.death=1..}] at @s run function frost:player/leave
-execute as @a[tag=fs.play,gamemode=spectator] at @s run function frost:player/leave
+execute as @a[tag=fs.play,tag=!fs.spectating,gamemode=spectator] at @s run function frost:player/leave
 scoreboard players remove @a[scores={fs.wait=1..}] fs.wait 1
 execute as @a[scores={frost=..-1}] at @s run function frost:ui/dispatch
 execute as @a[scores={frost=1..}] at @s run function frost:ui/dispatch
@@ -11,6 +11,7 @@ scoreboard players enable @a frost
 function #frost:event/kit
 execute as @a[tag=fs.play] at @s run function frost:kit/check
 execute as @e[tag=fs.veiled] at @s run function frost:veil/tick
+execute as @e[tag=fs.cc] run function frost:stats/control
 execute as @e[tag=fs.q_active] run function frost:control/tick
 execute as @e[tag=fs.haze] run function frost:hero2/status/tick
 execute as @e[tag=fs.forged] at @s run function frost:hero3/status/tick
@@ -48,7 +49,7 @@ execute as @a[tag=fs.play,tag=!fs.aiming,scores={fs.ko=0,fs.note=0,fs.hud=..0}] 
 function #frost:event/tick
 execute as @a[tag=fs.play] at @s run function frost:cooldown/tick
 execute as @a[tag=fs.play,tag=fs.veiled] run function frost:veil/mask_player
-execute as @a[tag=fs.play] at @s run function frost:health/tick
+execute as @a[tag=fs.play,tag=!fs.spectating] at @s run function frost:health/tick
 function frost:health/maintenance
 execute as @e[type=item_display,tag=fs.seal] run function frost:art/fx/tick
 execute if score #art fs.sys matches 1 as @a[tag=fs.hero3,tag=fs.play,scores={fs.plated=1..,fs.shield=1..,fs.ko=0}] at @s run function frost:origin/run {action:"frost:art/ward/tick"}

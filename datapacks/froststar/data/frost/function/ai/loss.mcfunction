@@ -12,6 +12,7 @@ scoreboard players set @s fs.etap 0
 scoreboard players set @s fs.ecd 0
 scoreboard players set @s fs.lock 0
 function frost:player/cleanse
+execute if score @s fs.lost matches ..1 run function frost:player/observe
 title @s times 3 34 10
 title @s subtitle [{"text":"你  ","color":"#8FF6CB"},{"score":{"name":"@s","objective":"fs.kills"},"color":"#8FF6CB"},{"text":"   ∶   ","color":"#F3F9FF"},{"score":{"name":"@s","objective":"fs.lost"},"color":"#FF92B4"},{"text":"  夜冕","color":"#FF92B4"}]
 execute if score @s fs.lost matches ..1 run title @s title {"text":"夜冕得分","color":"#FF92B4","bold":true}

@@ -1,3 +1,4 @@
+tag @s remove gl.queue
 scoreboard players reset @s gl.ffa
 scoreboard players set @s gl.hub 0
 team join gl.lobby @s

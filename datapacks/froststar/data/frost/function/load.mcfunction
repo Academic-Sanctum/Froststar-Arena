@@ -189,6 +189,10 @@ function frost:health/init
 tag @e[tag=fs.bow_slow] add fs.star_slow
 tag @e[tag=fs.bow_slow] remove fs.bow_slow
 function frost:hero2/mark/init
+scoreboard objectives add fs.view dummy
+scoreboard players set #arena fs.sys 0
+function frost:stats/load
+execute as @a[tag=fs.play] unless score @s fs.dealt matches 0.. run function frost:stats/reset
 function #frost:event/load
 scoreboard objectives add fs.snd dummy
 scoreboard objectives add yn.mark dummy

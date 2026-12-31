@@ -1,3 +1,4 @@
+function frost:player/resume
 scoreboard players set @s fs.shots 0
 scoreboard players set @s fs.tally 0
 scoreboard players set @s fs.linger 0

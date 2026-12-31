@@ -11,8 +11,9 @@ scoreboard players operation @s fs.id = #id fs.sys
 tag @s add fs.play
 scoreboard players set @s fs.death 0
 scoreboard players set @s fs.use 0
-scoreboard players set @s fs.kills 0
-scoreboard players set @s fs.lost 0
+function frost:stats/new
+scoreboard players operation @s fs.view = @s fs.side
+execute if score @s fs.side matches 3 run scoreboard players set @s fs.view 2
 scoreboard players set @s fs.wait 0
 scoreboard players set @s fs.ai 0
 scoreboard players set @s fs.duel 0

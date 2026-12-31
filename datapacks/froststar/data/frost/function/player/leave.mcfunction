@@ -1,3 +1,5 @@
+function frost:player/resume
+scoreboard players reset @s fs.view
 execute if entity @s[tag=fs.hero2] run function frost:hero2/mark/withdraw
 scoreboard players set @s fs.rgap 0
 scoreboard players set @s fs.buffer 0
