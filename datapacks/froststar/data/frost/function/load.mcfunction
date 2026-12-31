@@ -6,6 +6,11 @@ scoreboard objectives add fs.spill minecraft.dropped:minecraft.gunpowder
 scoreboard objectives add fs.death deathCount
 scoreboard objectives add fs.logout minecraft.custom:minecraft.leave_game
 scoreboard objectives add fs.sys dummy
+scoreboard objectives add fs.sample dummy
+scoreboard objectives add fs.step_x dummy
+scoreboard objectives add fs.step_z dummy
+scoreboard objectives add fs.pos_x dummy
+scoreboard objectives add fs.pos_z dummy
 scoreboard objectives add fs.id dummy
 scoreboard objectives add fs.side dummy
 scoreboard objectives add fs.hp dummy

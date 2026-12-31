@@ -1,4 +1,4 @@
-execute at @s run tag @e[tag=fs.enemy,distance=..14] add fs.near
+tag @e[tag=fs.enemy,distance=..14] add fs.near
 playsound minecraft:block.blue_ice.break player @a[distance=..18] ~ ~ ~ 0.39 1.48
 playsound minecraft:block.amethyst_block.break player @a[distance=..18] ~ ~ ~ 0.86 1
 execute if score #art fs.sys matches 1 run playsound frost:rin.a player @a[distance=..18] ~ ~ ~ 0.83 1

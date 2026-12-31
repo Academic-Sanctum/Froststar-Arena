@@ -6,5 +6,5 @@ execute if score @s fs.channel matches 5 unless items entity @s weapon.mainhand 
 scoreboard players set @s fs.lock 2
 execute if score @s fs.channel matches 2 run function frost:charge/pin
 execute unless entity @s[tag=fs.aiming] run return 0
-execute unless entity @s[tag=fs.held] at @s run return run function frost:charge/release
+execute unless entity @s[tag=fs.held] at @s run return run function frost:origin/run {action:"frost:charge/release"}
 tag @s remove fs.held

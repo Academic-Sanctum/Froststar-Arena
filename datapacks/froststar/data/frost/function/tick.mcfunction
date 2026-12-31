@@ -34,8 +34,12 @@ execute as @a[tag=fs.aiming] at @s run function frost:charge/tick
 execute as @e[type=marker,tag=fs.point] unless score @s fs.stamp = #clock fs.sys run kill @s
 execute as @e[type=minecraft:armor_stand,tag=fs.dummy] at @s run function frost:practice/tick
 execute as @e[type=minecraft:mannequin,tag=fs.bot] at @s run function frost:ai/tick
-execute as @a[tag=fs.play,tag=fs.hero2,tag=!fs.stunned,gamemode=!spectator,scores={fs.ko=0,fs.duel=0,fs.buffer=1..,fs.rgap=0,fs.lock=0}] at @s run function frost:hero2/r/buffer
-execute as @a[tag=fs.play,tag=!fs.stunned,gamemode=!spectator,scores={fs.ko=0,fs.use=1..,fs.lock=0}] unless score @s fs.duel matches 1.. at @s run function frost:cast/input
+execute as @a[tag=fs.quake_key] at @s if function frost:hero3/quake/ready rotated ~ 0 run function frost:origin/run {action:"frost:hero3/quake/cast"}
+tag @a[tag=fs.quake_key] remove fs.quake_key
+execute as @a[tag=yn.stab_key] at @s if function yan:stab/ready rotated ~ 0 run function yan:stab/start
+tag @a[tag=yn.stab_key] remove yn.stab_key
+execute as @a[tag=fs.play,tag=fs.hero2,tag=!fs.stunned,gamemode=!spectator,scores={fs.ko=0,fs.duel=0,fs.buffer=1..,fs.rgap=0,fs.lock=0}] at @s run function frost:origin/run {action:"frost:hero2/r/buffer"}
+execute as @a[tag=fs.play,tag=!fs.stunned,gamemode=!spectator,scores={fs.ko=0,fs.use=1..,fs.lock=0}] unless score @s fs.duel matches 1.. at @s run function frost:origin/run {action:"frost:cast/input"}
 execute as @a[scores={fs.use=1..}] if items entity @s weapon.mainhand minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{menu:1b}}] run function frost:ui/menu
 scoreboard players set @a[scores={fs.use=1..}] fs.use 0
 function frost:hero3/r/post
@@ -47,7 +51,11 @@ execute as @a[tag=fs.play,tag=fs.veiled] run function frost:veil/mask_player
 execute as @a[tag=fs.play] at @s run function frost:health/tick
 function frost:health/maintenance
 execute as @e[type=item_display,tag=fs.seal] run function frost:art/fx/tick
-execute if score #art fs.sys matches 1 as @a[tag=fs.hero3,tag=fs.play,scores={fs.plated=1..,fs.shield=1..,fs.ko=0}] at @s run function frost:art/ward/tick
+execute if score #art fs.sys matches 1 as @a[tag=fs.hero3,tag=fs.play,scores={fs.plated=1..,fs.shield=1..,fs.ko=0}] at @s run function frost:origin/run {action:"frost:art/ward/tick"}
 execute as @e[type=item_display,tag=fs.ward] unless score @s fs.stamp = #clock fs.sys run kill @s
 function frost:iceguard/visual
 tag @a[tag=fs.guarded] remove fs.guarded
+
+# 从本刻所有强制位移结束后的位置开始采样。停步时不读取玩家 NBT。
+execute as @a[tag=fs.play,tag=!fs.stunned,gamemode=!spectator,scores={fs.ko=0,fs.duel=0}] if predicate frost:walking run function frost:origin/record
+execute as @a[tag=!fs.play,tag=gl.outfit,gamemode=!spectator] if predicate frost:walking run function frost:origin/record

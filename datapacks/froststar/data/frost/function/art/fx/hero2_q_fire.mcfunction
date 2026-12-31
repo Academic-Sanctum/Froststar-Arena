@@ -1,3 +1,4 @@
+execute unless score @s fs.stamp = #clock fs.sys run return run kill @s
 scoreboard players add @s fs.life 1
 execute if score @s fs.life matches 16.. run return run kill @s
 execute if score @s fs.life matches 1 run data merge entity @s {"start_interpolation":0,"interpolation_duration":3,"transformation":{"translation":[0.0,0.05,0.0],"scale":[5.8,5.8,0.02],"left_rotation":[0.679715,0.194905,-0.194905,0.679715],"right_rotation":[0.0,0.0,0.0,1.0]}}

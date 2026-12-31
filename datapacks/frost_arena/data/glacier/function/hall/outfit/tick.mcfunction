@@ -10,4 +10,4 @@ execute if entity @s[tag=yn.hero] unless items entity @s hotbar.0 minecraft:carr
 execute if entity @s[tag=fs.hero3] unless items entity @s hotbar.0 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:21}}] run return run function glacier:hall/outfit/equip
 execute if entity @s[tag=fs.hero2] unless items entity @s hotbar.0 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:11}}] run return run function glacier:hall/outfit/equip
 execute if entity @s[tag=!yn.hero,tag=!fs.hero2,tag=!fs.hero3] unless items entity @s hotbar.0 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:1}}] run return run function glacier:hall/outfit/equip
-execute if score @s fs.use matches 1.. unless score @s gl.swing matches 1.. if items entity @s weapon.mainhand minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b}}] run function glacier:hall/outfit/attack
+execute if score @s fs.use matches 1.. unless score @s gl.swing matches 1.. if items entity @s weapon.mainhand minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b}}] run function frost:origin/run {action:"glacier:hall/outfit/attack"}

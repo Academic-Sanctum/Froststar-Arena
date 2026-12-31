@@ -13,4 +13,7 @@ execute if score #wardstep fs.sys matches 12 run function frost:art/ward/turn_12
 execute if score #wardstep fs.sys matches 14 run function frost:art/ward/turn_14
 execute if score #wardstep fs.sys matches 16 run function frost:art/ward/turn_16
 execute if score #wardstep fs.sys matches 18 run function frost:art/ward/turn_18
+# 两次粒子帧之间也移动护甲，四片各自沿上一帧角度继续旋转 18°。
+scoreboard players operation #wardstep fs.sys %= #shade2 fs.sys
+execute if score #wardstep fs.sys matches 1 as @e[type=item_display,tag=fs.myward] rotated as @s rotated ~-18 0 positioned ^ ^0.82 ^0.81 run tp @s ~ ~ ~ ~ 0
 tag @e[type=item_display,tag=fs.myward] remove fs.myward

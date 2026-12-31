@@ -22,6 +22,8 @@ scoreboard players set @s fs.shield_t 0
 scoreboard players set @s fs.mark 0
 scoreboard players set @s fs.ko 0
 scoreboard players set @s fs.out 0
+tag @s remove fs.quake_key
+tag @s remove yn.stab_key
 scoreboard players set @s fs.use 0
 scoreboard players set @s fs.ai 0
 scoreboard players set @s fs.duel 0

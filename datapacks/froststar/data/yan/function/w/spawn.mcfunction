@@ -8,5 +8,5 @@ function yan:fx/arrive
 execute at @s run function yan:fx/vanish
 function yan:fx/cloud
 scoreboard players set #wing yn.value 1
-execute at @s run function yan:w/second
-execute at @s run function yan:fx/screen
+execute at @s run function frost:origin/run {action:"yan:w/second"}
+execute at @s run function frost:origin/run {action:"yan:fx/screen"}

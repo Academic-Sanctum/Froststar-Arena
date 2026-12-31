@@ -1,1 +1,1 @@
-execute at @s summon minecraft:marker run function frost:hero3/r/start
+execute summon minecraft:marker run function frost:hero3/r/start

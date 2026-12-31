@@ -7,8 +7,7 @@ scoreboard players set @s fs.hud 0
 tag @s add fs.source
 execute if score @s fs.qctrl matches 1.. run tag @s add fs.reduced
 function frost:target/open
-execute store result score #ox fs.sys run data get entity @s Pos[0] 1000
-execute store result score #oz fs.sys run data get entity @s Pos[2] 1000
+execute summon minecraft:marker run function frost:hero3/quake/origin
 execute positioned ^ ^ ^1 summon marker run function frost:hero3/quake/axis
 execute as @e[tag=fs.enemy,distance=..5,scores={fs.ko=0,fs.hp=1..}] facing entity @s feet run function frost:hero3/quake/test
 function frost:hero3/quake/fx
