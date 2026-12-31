@@ -1,5 +1,11 @@
 # 霜星斗场版本记录
 
+## [1.0.5](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.5)
+
+- 钧的 Q「炽热钩锁」最大射程从 20 格缩短至 15 格，钩人和钩墙的距离同步调整。
+- W「熔岩铠甲」冷却从 12 秒延长至 15 秒。护盾仍持续 3 秒，护盾值和爆炸效果不变。
+- 技能物品提示、游戏手册和离线导出器已同步更新。
+
 ## [1.0.4](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.4)
 
 - 魇的左键突刺和背刺现在都每 1.1 秒造成 2 点流血伤害，共 3 次。每次失血时目标发光 1 秒，移动时留下血迹。每段突刺的流血总伤害从 8 点变为 6 点。
