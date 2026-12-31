@@ -1,0 +1,1 @@
+$title @s title {"translate":"frost.reticle.attack","fallback":"%2$s","shadow_color":0,"with":[{"text":"$(glyph)","font":"frost:attack","shadow_color":0},{"text":"$(lit)","color":"#86EFFF","shadow_color":0,"extra":[{"text":"$(dim)","color":"#576C88","shadow_color":0}]}]}

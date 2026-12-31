@@ -1,6 +1,6 @@
 # 仅当整数秒发生变化时改动物品。计时仍按每秒 20 刻计算。
-execute if score @s fs.a matches 1.. run function frost:hero3/cooldown/update/a
-execute unless score @s fs.a matches 1.. unless score @s fs.cs_a matches 0 run function frost:hero3/cooldown/update/a
+execute unless score @s fs.cs_a matches 0 run function frost:hero3/cooldown/update/a
+function frost:attack/tick
 execute if score @s fs.q matches 1.. run function frost:hero3/cooldown/update/q
 execute unless score @s fs.q matches 1.. unless score @s fs.cs_q matches 0 run function frost:hero3/cooldown/update/q
 execute if score @s fs.w matches 1.. run function frost:hero3/cooldown/update/w

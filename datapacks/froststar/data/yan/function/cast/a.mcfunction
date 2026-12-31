@@ -1,4 +1,4 @@
-execute if score @s fs.a matches 1.. run return run function frost:ui/cooldown
+execute if score @s fs.a matches 1.. run return 0
 function yan:begin
 function yan:a/cast
 function yan:end

@@ -4,6 +4,8 @@ scoreboard players set #picked fs.sys 1
 scoreboard players operation @s fs.hp < @s fs.maxhp
 scoreboard players set @s fs.hud 0
 execute at @s run playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.58 1.3399999999999999
+tag @s remove fs.abar
+scoreboard players set @s fs.ahint 21
 title @s times 2 14 5
 title @s subtitle {"text":"生命 +24","color":"#FF657D","bold":true}
 title @s title {"text":"","color":"#F3F9FF"}

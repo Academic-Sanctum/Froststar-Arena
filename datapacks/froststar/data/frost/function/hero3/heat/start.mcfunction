@@ -2,6 +2,8 @@ scoreboard players set @s fs.heat 100
 scoreboard players set @s fs.hot 100
 attribute @s minecraft:movement_speed modifier remove frost:heat
 attribute @s minecraft:movement_speed modifier add frost:heat 0.2 add_multiplied_total
+tag @s remove fs.abar
+scoreboard players set @s fs.ahint 25
 title @s times 2 16 7
 title @s subtitle {"text":"过 热   /   技能强化  5 秒","color":"#FFD689","bold":true}
 title @s title {"text":"","color":"#F3F9FF"}

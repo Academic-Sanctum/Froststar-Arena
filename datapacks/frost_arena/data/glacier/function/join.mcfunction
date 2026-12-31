@@ -1,3 +1,4 @@
+function frost:attack/reset
 tag @s remove gl.gallery
 tag @s remove gl.outfit
 scoreboard players set @s gl.pick 0

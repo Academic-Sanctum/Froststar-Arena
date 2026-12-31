@@ -4,6 +4,8 @@ attribute @s minecraft:movement_speed modifier remove frost:rush
 attribute @s minecraft:movement_speed modifier add frost:rush 0.4 add_multiplied_total
 scoreboard players set @s fs.hud 0
 execute at @s run playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.58 1.76
+tag @s remove fs.abar
+scoreboard players set @s fs.ahint 21
 title @s times 2 14 5
 title @s subtitle {"text":"移速 +40%  ·  8 秒","color":"#78FFD0","bold":true}
 title @s title {"text":"","color":"#F3F9FF"}

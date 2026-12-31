@@ -71,6 +71,11 @@ scoreboard objectives add fs.etap dummy
 scoreboard objectives add fs.air dummy
 scoreboard objectives add fs.ecd dummy
 scoreboard objectives add fs.cs_a dummy
+scoreboard objectives add fs.aprev dummy
+scoreboard objectives add fs.atotal dummy
+scoreboard objectives add fs.aframe dummy
+scoreboard objectives add fs.ahint dummy
+function frost:attack/load
 scoreboard objectives add fs.cs_q dummy
 scoreboard objectives add fs.cs_w dummy
 scoreboard objectives add fs.cs_e dummy

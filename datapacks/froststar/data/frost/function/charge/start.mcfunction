@@ -1,3 +1,6 @@
+# 让出标题给蓄力条，松手后切回武器可继续看到普攻进度。
+tag @s remove fs.abar
+scoreboard players set @s fs.ahint 0
 $scoreboard players set @s fs.channel $(slot)
 tag @s add fs.aiming
 scoreboard players set @s fs.charge 0

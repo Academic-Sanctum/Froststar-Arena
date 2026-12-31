@@ -5,6 +5,7 @@ scoreboard players set @s fs.mark 0
 function frost:player/cleanse
 execute if score @s fs.side matches 1 run tellraw @a[tag=fs.play,scores={fs.side=1}] [{"text":"✦  ","color":"#FFD57A"},{"selector":"@e[tag=fs.source,limit=1]","color":"#73E2FF"},{"text":"  击破  ","color":"#F3F9FF"},{"selector":"@s","color":"#FF92B4"},{"text":"     /     ","color":"#9BAAC9"},{"score":{"name":"@e[tag=fs.source,limit=1]","objective":"fs.kills"},"color":"#FFD57A"},{"text":" 击破","color":"#FFD57A"}]
 execute if score @s fs.side matches 2..3 run tellraw @a[tag=fs.play,scores={fs.side=2..3}] [{"text":"✦  ","color":"#FFD57A"},{"selector":"@e[tag=fs.source,limit=1]","color":"#73E2FF"},{"text":"  击破  ","color":"#F3F9FF"},{"selector":"@s","color":"#FF92B4"},{"text":"     /     ","color":"#9BAAC9"},{"score":{"name":"@e[tag=fs.source,limit=1]","objective":"fs.kills"},"color":"#FFD57A"},{"text":" 击破","color":"#FFD57A"}]
+title @s times 3 24 8
 title @s subtitle [{"text":"被 ","color":"#9BAAC9"},{"selector":"@e[tag=fs.source,limit=1]","color":"#FFD57A"},{"text":" 击破   /   3 秒后回场","color":"#F3F9FF"}]
 title @s title {"text":"霜星破碎","color":"#FF92B4","bold":true}
 execute as @a[tag=fs.source,limit=1] run execute at @s run playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.24 1.85

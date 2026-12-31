@@ -1,3 +1,4 @@
+execute if entity @s[type=player] run function frost:attack/reset
 execute if entity @s[tag=yn.hero] run function yan:cleanup
 function frost:hero3/clear
 function frost:rime/clear_target

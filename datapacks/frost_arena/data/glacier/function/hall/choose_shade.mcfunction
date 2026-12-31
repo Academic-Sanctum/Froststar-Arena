@@ -1,3 +1,4 @@
+function frost:attack/reset
 tag @s remove fs.hero2
 tag @s remove fs.hero3
 tag @s remove yn.hero

@@ -18,4 +18,3 @@ tag @e[tag=fs.quake_hit] remove fs.quake_hit
 function frost:target/close
 tag @s remove fs.reduced
 tag @s remove fs.source
-function frost:hero3/cooldown/update/a

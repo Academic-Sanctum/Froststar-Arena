@@ -11,3 +11,8 @@ execute if entity @s[tag=fs.hero3] unless items entity @s hotbar.0 minecraft:car
 execute if entity @s[tag=fs.hero2] unless items entity @s hotbar.0 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:11}}] run return run function glacier:hall/outfit/equip
 execute if entity @s[tag=!yn.hero,tag=!fs.hero2,tag=!fs.hero3] unless items entity @s hotbar.0 minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b,key:1}}] run return run function glacier:hall/outfit/equip
 execute if score @s fs.use matches 1.. unless score @s gl.swing matches 1.. if items entity @s weapon.mainhand minecraft:carrot_on_a_stick[minecraft:custom_data~{froststar:{gear:1b}}] run function frost:origin/run {action:"glacier:hall/outfit/attack"}
+
+# 大厅试挥复用同一进度条，保持战斗计时独立。
+execute if score @s gl.swing matches 1.. run scoreboard players operation #aLeft fs.sys = @s gl.swing
+execute if score @s gl.swing matches 1.. run function frost:attack/progress
+execute unless score @s gl.swing matches 1.. if score @s fs.aprev matches 1.. run function frost:attack/finish
