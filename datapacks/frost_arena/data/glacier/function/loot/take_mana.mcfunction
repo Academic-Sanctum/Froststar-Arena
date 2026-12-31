@@ -1,5 +1,7 @@
+execute if score #picked fs.sys matches 1 run return 0
 scoreboard players add @s fs.mp 30
-execute if score @s fs.mp matches 101.. run scoreboard players set @s fs.mp 100
+scoreboard players set #picked fs.sys 1
+scoreboard players operation @s fs.mp < @s fs.maxmp
 scoreboard players set @s fs.hud 0
 execute at @s run playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.58 1.48
 tag @s remove fs.abar

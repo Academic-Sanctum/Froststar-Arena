@@ -15,6 +15,7 @@ scoreboard objectives add fs.id dummy
 scoreboard objectives add fs.side dummy
 scoreboard objectives add fs.hp dummy
 scoreboard objectives add fs.mp dummy
+scoreboard objectives add fs.maxmp dummy
 scoreboard objectives add fs.shield dummy
 scoreboard objectives add fs.shield_t dummy
 scoreboard objectives add fs.mark dummy
@@ -183,6 +184,9 @@ tag @a remove fs.enemy
 tag @a remove fs.victim
 tag @e[tag=fs.reduced] remove fs.reduced
 execute as @a[tag=fs.play] run function frost:player/stride
+# 重载只更新法力上限，保留当前法力。
+execute as @a[tag=fs.play] run function frost:player/mana_cap
+scoreboard players set @e[tag=fs.bot] fs.maxmp 100
 execute as @a[tag=fs.play] run function frost:hero3/cap
 scoreboard players set #100 fs.sys 100
 execute as @a[tag=fs.play,tag=fs.hero2] run function frost:hero2/r/resume

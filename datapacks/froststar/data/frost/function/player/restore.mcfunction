@@ -10,7 +10,8 @@ function frost:player/cleanse
 function frost:player/stride
 function frost:hero3/cap
 scoreboard players operation @s fs.hp = @s fs.maxhp
-scoreboard players set @s fs.mp 100
+function frost:player/mana_cap
+scoreboard players operation @s fs.mp = @s fs.maxmp
 scoreboard players set @s fs.shield 0
 scoreboard players set @s fs.shield_t 0
 scoreboard players set @s fs.mark 0

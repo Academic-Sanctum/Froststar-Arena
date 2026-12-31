@@ -1,6 +1,6 @@
 execute if score @s fs.a matches 1.. run return 0
-execute unless score @s fs.mp matches 10.. run return run function frost:ui/empty
-scoreboard players remove @s fs.mp 10
+execute unless score @s fs.mp matches 8.. run return run function frost:ui/empty
+scoreboard players remove @s fs.mp 8
 scoreboard players set @s fs.a 24
 scoreboard players set @s fs.lock 4
 scoreboard players set @s fs.note 0

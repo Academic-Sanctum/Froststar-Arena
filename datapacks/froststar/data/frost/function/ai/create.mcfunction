@@ -6,6 +6,7 @@ scoreboard players add #id fs.sys 1
 scoreboard players operation @s fs.id = #id fs.sys
 scoreboard players set @s fs.side 5
 scoreboard players set @s fs.hp 100
+scoreboard players set @s fs.maxmp 100
 scoreboard players set @s fs.mp 100
 scoreboard players set @s fs.shield 0
 scoreboard players set @s fs.shield_t 0

@@ -2,8 +2,8 @@ scoreboard players set @s fs.regen 0
 scoreboard players add @s fs.phase 1
 execute if score @s fs.phase matches 5.. run scoreboard players set @s fs.phase 0
 # 镜像在场时照常回蓝。若已耗尽，先让本刻的镜像结算处理消散。
-execute if score @s fs.mp matches ..99 unless entity @s[tag=yn.hero,scores={yn.window=1..,fs.mp=..0}] if score @s fs.phase matches 0..2 run scoreboard players add @s fs.mp 1
-execute if score @s fs.mp matches ..99 unless entity @s[tag=yn.hero,scores={yn.window=1..,fs.mp=..0}] if score @s fs.phase matches 3..4 if items entity @s armor.head *[minecraft:custom_data~{froststar:{gear:1b,key:6}}] run scoreboard players add @s fs.mp 1
+execute if score @s fs.mp < @s fs.maxmp unless entity @s[tag=yn.hero,scores={yn.window=1..,fs.mp=..0}] if score @s fs.phase matches 0..2 run scoreboard players add @s fs.mp 1
+execute if score @s fs.mp < @s fs.maxmp unless entity @s[tag=yn.hero,scores={yn.window=1..,fs.mp=..0}] if score @s fs.phase matches 3..4 if items entity @s armor.head *[minecraft:custom_data~{froststar:{gear:1b,key:6}}] run scoreboard players add @s fs.mp 1
 execute if score @s fs.out matches 0 if score @s fs.hp < @s fs.maxhp if score @s fs.phase matches 1..2 run scoreboard players add @s fs.hp 1
 execute if score @s fs.out matches 0 if score @s fs.hp < @s fs.maxhp if score @s fs.phase matches 3..4 if items entity @s armor.legs *[minecraft:custom_data~{froststar:{gear:1b,key:8}}] run scoreboard players add @s fs.hp 1
 execute unless entity @s[tag=fs.veiled] if score @s fs.mark matches 1.. run particle minecraft:snowflake ~ ~2.15 ~ 0.15 0.1 0.15 0.005 3 normal @a[distance=..42]
