@@ -151,6 +151,7 @@ scoreboard objectives add fs.repair dummy
 scoreboard objectives add fs.moved dummy
 scoreboard objectives add fs.fury dummy
 scoreboard objectives add fs.rush dummy
+scoreboard objectives add fs.haste dummy
 scoreboard objectives add fs.bite dummy
 scoreboard objectives add fs.bpower dummy
 scoreboard objectives add fs.chain dummy
