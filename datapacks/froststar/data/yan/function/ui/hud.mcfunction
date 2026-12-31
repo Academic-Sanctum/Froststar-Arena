@@ -19,11 +19,6 @@ execute if score @s yn.backcd matches 33..34 run data modify storage frost:tmp b
 execute if score @s yn.backcd matches 35..36 run data modify storage frost:tmp bar.back set value "1.8"
 execute if score @s yn.backcd matches 37..38 run data modify storage frost:tmp bar.back set value "1.9"
 execute if score @s yn.backcd matches 39..40 run data modify storage frost:tmp bar.back set value "2.0"
-execute if score @s yn.backcd matches 41..42 run data modify storage frost:tmp bar.back set value "2.1"
-execute if score @s yn.backcd matches 43..44 run data modify storage frost:tmp bar.back set value "2.2"
-execute if score @s yn.backcd matches 45..46 run data modify storage frost:tmp bar.back set value "2.3"
-execute if score @s yn.backcd matches 47..48 run data modify storage frost:tmp bar.back set value "2.4"
-execute if score @s yn.backcd matches 49..50 run data modify storage frost:tmp bar.back set value "2.5"
 scoreboard players set @s fs.hud 4
 scoreboard players operation @s fs.qs = @s fs.q
 scoreboard players add @s fs.qs 19
@@ -77,8 +72,8 @@ execute if score @s yn.mark matches 41..60 run data modify storage frost:tmp bar
 execute if score @s yn.again matches 1..20 run data modify storage frost:tmp bar.e set value "再换1"
 execute if score @s yn.again matches 21..40 run data modify storage frost:tmp bar.e set value "再换2"
 data modify storage frost:tmp bar.drain set value ""
-execute if score @s yn.window matches 1.. if score @s yn.link matches 1 run data modify storage frost:tmp bar.drain set value " −2蓝/秒"
-execute if score @s yn.window matches 1.. if score @s yn.link matches 2.. run data modify storage frost:tmp bar.drain set value " −4蓝/秒"
+execute if score @s yn.window matches 1.. if score @s yn.link matches 1 run data modify storage frost:tmp bar.drain set value " 耗2蓝/秒"
+execute if score @s yn.window matches 1.. if score @s yn.link matches 2.. run data modify storage frost:tmp bar.drain set value " 耗4蓝/秒"
 data modify storage frost:tmp bar.note set value ""
 execute if score @s yn.window matches 1..20 run data modify storage frost:tmp bar.note set value "  镜像1秒"
 execute if score @s yn.window matches 21..40 run data modify storage frost:tmp bar.note set value "  镜像2秒"
