@@ -2,6 +2,8 @@ tag @s remove fs.hero2
 tag @s remove fs.hero3
 tag @s remove yn.hero
 scoreboard players set @s gl.pick 1
+scoreboard players set @s gl.swing 0
+function glacier:hall/outfit/equip
 title @s clear
 title @s times 2 17 6
 title @s title {"text":"已选择  凛","color":"#83EAFF","bold":true}

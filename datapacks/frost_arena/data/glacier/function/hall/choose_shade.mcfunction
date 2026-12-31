@@ -3,6 +3,8 @@ tag @s remove fs.hero3
 tag @s remove yn.hero
 tag @s add fs.hero2
 scoreboard players set @s gl.pick 2
+scoreboard players set @s gl.swing 0
+function glacier:hall/outfit/equip
 title @s clear
 title @s times 2 17 6
 title @s title {"text":"已选择  蚀","color":"#D2A1FF","bold":true}

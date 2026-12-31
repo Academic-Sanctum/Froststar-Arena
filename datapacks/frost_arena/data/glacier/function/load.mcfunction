@@ -49,3 +49,5 @@ execute if score #art fs.sys matches 1 run execute as @a[tag=!fs.veiled] run fun
 
 scoreboard objectives add gl.hall trigger
 scoreboard objectives add gl.pick dummy
+scoreboard objectives add gl.swing dummy
+scoreboard objectives add gl.trace dummy

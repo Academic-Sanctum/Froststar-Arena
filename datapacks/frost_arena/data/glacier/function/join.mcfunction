@@ -1,4 +1,8 @@
 tag @s remove gl.gallery
+tag @s remove gl.outfit
+scoreboard players set @s gl.pick 0
+scoreboard players reset @s gl.swing
+scoreboard players reset @s gl.trace
 execute if score @s fs.side matches 1 run team join gl.violet @s
 execute if score @s fs.side matches 2 run team join gl.red @s
 execute if score @s fs.side matches 3 run team join gl.blue @s

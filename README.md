@@ -1,10 +1,10 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.10](releases/1.0.10.md)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.11](releases/1.0.11.md)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-钧的普通重锤和过热重锤在第一人称中只显示武器。选角厅保留双手斜握姿势。已有世界可[查看材质包更新方法](releases/1.0.10.md#安装)。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.10.zip)、[材质包](dist/Froststar-Art-1.0.10.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.10.html)。
+选中英雄后，玩家会立刻穿上该英雄的整套护甲，第 1 格获得普攻武器。大厅内可右键试用普攻，进入对战后才会获得四个技能。[已有世界的更新方法](releases/1.0.11.md#安装)适用于 v1.0.10。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.11.zip)、[材质包](dist/Froststar-Art-1.0.11.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.11.html)。
 
 | 已公开的 v1.0.3 | 适用场景 |
 | --- | --- |
