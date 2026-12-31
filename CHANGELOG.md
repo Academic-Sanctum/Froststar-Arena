@@ -1,5 +1,10 @@
 # 霜星斗场版本记录
 
+## [1.0.6](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.6)
+
+- 魇触发背刺后，普攻冷却从 2 秒延长到 **2.5 秒**。冷却期间，魇和镜像都无法追加普通攻击。普通挥刀的冷却仍为 0.7 秒。
+- 动作栏的背刺倒计时、武器说明、游戏手册和霜星工坊同步更新。
+
 ## [1.0.5](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.5)
 
 - 魇的 W「镜像欺诈」施放消耗从 24 点法力提高到 32 点。施放前至少需要 33 点法力，扣除 32 点后须留 1 点维持镜像。每个镜像每秒仍消耗 2 点法力，冷却仍为 18 秒。

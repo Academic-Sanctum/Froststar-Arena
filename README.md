@@ -1,10 +1,10 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.5](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.5)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.6](https://github.com/Academic-Sanctum/Froststar-Arena/releases/tag/v1.0.6)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-**v1.0.5 · 凛的法力上限提高到 150 点，普攻每次消耗 8 点法力。**　[查看已有世界的更新方法](releases/1.0.5.md#下载与更新)
+**v1.0.6 · 魇的背刺冷却延长至 2.5 秒，普通挥刀仍为 0.7 秒。**　[查看已有世界的更新方法](releases/1.0.6.md#下载与更新)
 
 快捷栏上方的红条显示生命，蓝条显示法力。每条分为 10 格，中间的大金扣标出 50%。凛每格为 15 点法力，其他英雄每格为 10 点。换英雄时，中央徽章和数值上限会一起变化。钧的 Q「炽热钩锁」最远可钩 15 格，W「熔岩铠甲」冷却为 15 秒。
 
@@ -12,11 +12,11 @@
 
 选好英雄即可穿上双层盔甲，在大厅试挥武器。边走边施法时，攻击和特效会跟随出手位置。普攻冷却期间保留武器，准心下方显示[四种颜色的进度条](docs/images/attack-colors.png)。凛的普攻消耗 8 点法力，造成 8 点伤害，冷却 1.2 秒，第二击命中后加速 20%，持续 1 秒。Q 蓄力条的金线变绿时，即可松手发射。
 
-| 下载 v1.0.5 | 适用场景 |
+| 下载 v1.0.6 | 适用场景 |
 | --- | --- |
-| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Arena-1.0.5.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
-| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Exporter-1.0.5.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
-| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.5/Froststar-Art-1.0.5.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
+| [完整地图 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.6/Froststar-Arena-1.0.6.zip) | 房主和单人玩家使用。内含世界、两个数据包和配套材质。 |
+| [霜星工坊 HTML](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.6/Froststar-Exporter-1.0.6.html) | 在浏览器中调整英雄数值，离线导出核心数据包。 |
+| [独立材质包 ZIP](https://github.com/Academic-Sanctum/Froststar-Arena/releases/download/v1.0.6/Froststar-Art-1.0.6.zip) | 联机玩家单独启用，显示装备、技能图标、血条和特效，播放专属音效。 |
 
 ## 第一次开局
 
@@ -70,7 +70,7 @@
 
 至少有 33 点法力时，按 W 消耗 32 点法力，召唤两个镜像从两侧包抄。镜像飞刀命中后会尝试瞬身绕背，近战偶尔跳斩。它们近身会放慢脚步，挥刀后短退，趁对手转身追击时，用 E 换位绕背。每个镜像每秒消耗 2 点法力，期间照常回蓝。
 
-右键普攻造成 5 点伤害，背刺后冷却 2 秒。背刺和左键突刺穿过敌人都会使其流血，每 1.1 秒扣 2 点生命，共 3 次。敌人每次失血时发光 1 秒，移动时留下血迹。
+右键普攻造成 5 点伤害，背刺后冷却 2.5 秒。背刺和左键突刺穿过敌人都会使其流血，每 1.1 秒扣 2 点生命，共 3 次。敌人每次失血时发光 1 秒，移动时留下血迹。
 
 [查看魇的技能与连招 →](docs/heroes/yan.md)
 

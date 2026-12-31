@@ -1,4 +1,4 @@
-scoreboard players set @a[tag=fs.source,limit=1] yn.backcd 40
+scoreboard players set @a[tag=fs.source,limit=1] yn.backcd 50
 scoreboard players operation @a[tag=fs.source,limit=1] fs.a = @a[tag=fs.source,limit=1] yn.backcd
 scoreboard players set @s fs.dmg 16
 scoreboard players set @a[tag=fs.source,limit=1] yn.flash 11

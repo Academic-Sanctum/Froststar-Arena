@@ -19,7 +19,14 @@ execute if score @s yn.backcd matches 33..34 run data modify storage frost:tmp b
 execute if score @s yn.backcd matches 35..36 run data modify storage frost:tmp bar.back set value "1.8"
 execute if score @s yn.backcd matches 37..38 run data modify storage frost:tmp bar.back set value "1.9"
 execute if score @s yn.backcd matches 39..40 run data modify storage frost:tmp bar.back set value "2.0"
+execute if score @s yn.backcd matches 41..42 run data modify storage frost:tmp bar.back set value "2.1"
+execute if score @s yn.backcd matches 43..44 run data modify storage frost:tmp bar.back set value "2.2"
+execute if score @s yn.backcd matches 45..46 run data modify storage frost:tmp bar.back set value "2.3"
+execute if score @s yn.backcd matches 47..48 run data modify storage frost:tmp bar.back set value "2.4"
+execute if score @s yn.backcd matches 49..50 run data modify storage frost:tmp bar.back set value "2.5"
 scoreboard players set @s fs.hud 4
+# 最后一次刷新对齐背刺结束，避免就绪图标滞后。
+execute if score @s yn.backcd matches 1..3 run scoreboard players operation @s fs.hud = @s yn.backcd
 scoreboard players operation @s fs.qs = @s fs.q
 scoreboard players add @s fs.qs 19
 scoreboard players operation @s fs.qs /= #20 fs.sys
