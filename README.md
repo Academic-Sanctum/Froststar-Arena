@@ -1,10 +1,10 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.4](releases/1.0.4.md)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.5](releases/1.0.5.md)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-本地 v1.0.4 使用新版双层盔甲。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.4.zip)、[材质包](dist/Froststar-Art-1.0.4.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.4.html)。
+本地 v1.0.5 的四套双层盔甲采用原版像素尺寸。穿戴贴图为 64×32，背包图标为 16×16。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.5.zip)、[材质包](dist/Froststar-Art-1.0.5.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.5.html)。
 
 | 已公开的 v1.0.3 | 适用场景 |
 | --- | --- |
