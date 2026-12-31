@@ -1,7 +1,6 @@
 # 对战生命与原版 Health 独立。护盾先扣，伤害永远不会调用 /damage。
 # 防止同一轮多段命中在击破之后再次结算目标。
 execute if entity @s[type=player] if score @s fs.ko matches 1.. run return 0
-tag @s remove fs.guarded
 scoreboard players set @s fs.out 100
 scoreboard players set @e[tag=fs.source,limit=1] fs.out 100
 scoreboard players set @e[tag=fs.source,limit=1] fs.hud 0

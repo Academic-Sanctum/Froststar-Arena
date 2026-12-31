@@ -102,10 +102,15 @@ scoreboard objectives add fs.cross dummy
 scoreboard objectives add fs.raised dummy
 scoreboard objectives add fs.charge dummy
 scoreboard objectives add fs.iceguard dummy
+function frost:charge/q_load
+# 旧版最多可有五面，重载时同步当前对战中的数量。
+scoreboard players set @a[scores={fs.iceguard=4..}] fs.iceguard 3
 scoreboard objectives add fs.ice_t dummy
 scoreboard objectives add fs.channel dummy
 scoreboard players set #3 fs.sys 3
+scoreboard players set #7 fs.sys 7
 scoreboard players set #8 fs.sys 8
+scoreboard players set #10 fs.sys 10
 scoreboard players set #16 fs.sys 16
 scoreboard objectives add fs.veil dummy
 scoreboard objectives add fs.hslot dummy

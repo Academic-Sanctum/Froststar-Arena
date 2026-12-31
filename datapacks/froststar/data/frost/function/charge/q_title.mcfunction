@@ -1,0 +1,1 @@
+$title @s title {"translate":"frost.reticle.charge_q","fallback":"%2$s","shadow_color":0,"with":[{"text":"$(glyph)","font":"frost:charge_q","shadow_color":0},{"text":"$(left)","color":"#72E9FF","shadow_color":0,"extra":[{"text":"$(wait)","color":"#647693"},{"text":"|","color":"$(line)"},{"text":"$(right)"},{"text":"$(dim)","color":"#647693"}]}]}

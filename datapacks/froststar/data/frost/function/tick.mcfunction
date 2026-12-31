@@ -55,7 +55,6 @@ execute as @e[type=item_display,tag=fs.seal] run function frost:art/fx/tick
 execute if score #art fs.sys matches 1 as @a[tag=fs.hero3,tag=fs.play,scores={fs.plated=1..,fs.shield=1..,fs.ko=0}] at @s run function frost:origin/run {action:"frost:art/ward/tick"}
 execute as @e[type=item_display,tag=fs.ward] unless score @s fs.stamp = #clock fs.sys run kill @s
 function frost:iceguard/visual
-tag @a[tag=fs.guarded] remove fs.guarded
 
 # 从本刻所有强制位移结束后的位置开始采样。停步时不读取玩家 NBT。
 execute as @a[tag=fs.play,tag=!fs.stunned,gamemode=!spectator,scores={fs.ko=0,fs.duel=0}] if predicate frost:walking run function frost:origin/record
