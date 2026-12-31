@@ -1,10 +1,10 @@
 # 霜星斗场 · Froststar Arena
 
-**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.7](releases/1.0.7.md)**
+**Minecraft Java 26.4.1 · 原版数据包 · 四英雄 PvP · [v1.0.8](releases/1.0.8.md)**
 
 在半径 60 格的悬空斗场里，抢占天桥上的视野，用冰墙切断追击，或趁对手争夺补给时绕后背刺。可与朋友自由混战、红蓝组队，也可以先找 AI 单挑。无需安装模组或插件。
 
-本地 v1.0.7 调整了暮影弩和熔铁重锤的握姿，为魇新增立体绯镜短刀。保留双层盔甲和原版方块材质。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.7.zip)、[材质包](dist/Froststar-Art-1.0.7.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.7.html)。
+本地 v1.0.8 放大了钧的重锤，在选角厅和第一人称中呈现双手斜握，并调整了凛的星霜杖和魇的绯镜短刀。已有世界请[同步更新材质包和展台函数](releases/1.0.8.md#安装)。构建后可在 `dist/` 取用 [地图](dist/Froststar-Arena-1.0.8.zip)、[材质包](dist/Froststar-Art-1.0.8.zip) 和 [离线导出器](dist/Froststar-Exporter-1.0.8.html)。
 
 | 已公开的 v1.0.3 | 适用场景 |
 | --- | --- |
@@ -92,7 +92,7 @@
 
 ![四位英雄的武器与物品图标](docs/images/weapons.png)
 
-![暮影弩、熔铁重锤、绯镜短刀在第一人称和第三人称下的离线预览](docs/images/grip.png)
+![钧、凛、魇的握持角度与钧的展台姿势预览](docs/images/grip.png)
 
 ![魇的绯镜套装、技能图标及二段状态](docs/images/yan.png)
 
