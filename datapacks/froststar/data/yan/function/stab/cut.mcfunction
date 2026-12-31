@@ -3,4 +3,4 @@ tag @s add yn.cut
 particle minecraft:sweep_attack ~ ~1 ~ 0 0 0 0 1 force @a[distance=..36]
 playsound minecraft:entity.player.attack.crit player @a[distance=..20] ~ ~ ~ .6 .86
 scoreboard players operation #victim yn.value = @s fs.id
-execute summon marker run function yan:stab/wound
+execute at @s summon minecraft:marker run function yan:bleed/start

@@ -3,10 +3,11 @@ execute as @e[tag=yn.clone] at @s run function yan:clone/tick
 execute as @e[tag=yn.burst] at @s run function yan:burst/tick
 execute as @e[tag=yn.art] at @s run function yan:fx/tick
 execute as @e[type=block_display,tag=yn.glass] at @s run function yan:fx/glass
-execute as @e[type=marker,tag=yn.wound] at @s run function yan:stab/tick
 execute as @e[type=marker,tag=yn.cage] at @s run function yan:r/pin
 
 scoreboard players remove @e[scores={yn.hit=1..}] yn.hit 1
+# 原版发光施加当刻就会递减。中途续一次，由 q/dim 按实际 20 刻结束。
+execute as @e[scores={yn.hit=10}] run function yan:q/light
 execute as @e[type=marker,tag=yn.bleed] at @s run function yan:bleed/tick
 execute as @e[tag=yn.lit] run function yan:q/dim
 execute as @a[tag=yn.masked] run function yan:name/check

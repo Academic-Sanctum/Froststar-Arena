@@ -1,4 +1,4 @@
-# 每次背刺独立计时，延续前一次尚未结算的流血，击破归原施法者。
+# 背刺和每段突刺分别计时，击破归触发这次流血的施法者。
 tag @s add yn.owned
 tag @s add yn.bleed
 scoreboard players operation @s fs.owner = @a[tag=fs.source,limit=1] fs.id
